@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-hot-cocoa-mug-with-marshmallows",
+  "finished": "assets/cartoon-hot-cocoa-mug-with-marshmallows-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The first cup outline fixes the subject position and gives a beginner one useful connected contour.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Second generated six-panel raster sheet after rejecting first scale-shift iteration; kept raw sheet privately."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "cup outline",
+      "introduced_by_step": 1,
+      "description": "Draw a wide rounded mug body with an open elliptical rim; reserve the right edge for a handle."
+    },
+    {
+      "name": "handle and base",
+      "introduced_by_step": 2,
+      "description": "Connect a C-shaped handle to the reserved right edge and add a short base curve."
+    },
+    {
+      "name": "cocoa surface",
+      "introduced_by_step": 3,
+      "description": "Draw a shallow curved cocoa surface just below the rim, kept inside the mug."
+    },
+    {
+      "name": "two marshmallows",
+      "introduced_by_step": 4,
+      "description": "Place exactly two small tilted marshmallow rectangles overlapping the cocoa surface."
+    },
+    {
+      "name": "steam curls and highlight",
+      "introduced_by_step": 5,
+      "description": "Add two short steam curls above the cup and a small shine dash on its left side."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-1.jpg",
+      "step_name": "Cup Outline",
+      "visible_job": "Draw a wide rounded mug body with an open elliptical rim.",
+      "instruction": "Draw a wide rounded mug body with an open elliptical rim.",
+      "adds": [
+        "cup outline"
+      ],
+      "introduces": [
+        "cup outline"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-2.jpg",
+      "step_name": "Handle And Base",
+      "visible_job": "Connect a C-shaped handle to the reserved right edge and add a short base curve.",
+      "instruction": "Connect a C-shaped handle to the reserved right edge and add a short base curve.",
+      "adds": [
+        "handle and base"
+      ],
+      "introduces": [
+        "handle and base"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-3.jpg",
+      "step_name": "Cocoa Surface",
+      "visible_job": "Draw a shallow curved cocoa surface just below the rim, kept inside the mug.",
+      "instruction": "Draw a shallow curved cocoa surface just below the rim, kept inside the mug.",
+      "adds": [
+        "cocoa surface"
+      ],
+      "introduces": [
+        "cocoa surface"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-4.jpg",
+      "step_name": "Two Marshmallows",
+      "visible_job": "Place exactly two small tilted marshmallow rectangles overlapping the cocoa surface.",
+      "instruction": "Place exactly two small tilted marshmallow rectangles overlapping the cocoa surface.",
+      "adds": [
+        "two marshmallows"
+      ],
+      "introduces": [
+        "two marshmallows"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-5.jpg",
+      "step_name": "Steam Curls And Highlight",
+      "visible_job": "Add two short steam curls above the cup and a small shine dash on its left side.",
+      "instruction": "Add two short steam curls above the cup and a small shine dash on its left side.",
+      "adds": [
+        "steam curls and highlight"
+      ],
+      "introduces": [
+        "steam curls and highlight"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-hot-cocoa-mug-with-marshmallows-finished-v1.jpg",
+    "step_name": "Color and shade the established drawing",
+    "visible_job": "Apply restrained color and texture to established contours only.",
+    "instruction": "Use thick black felt-tip marker and warm saturated marker fill on the existing shapes; leave all contours and details in place.",
+    "adds": [
+      "color and texture in established regions"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.0,
+    "finished_art_score": 8.1,
+    "first_step_observation": "A single centered connected silhouette fixes the scale and gives a useful copyable starting contour.",
+    "draw_through_observation": "Each saved adjacent pair adds the named feature; established main contours remain at fixed anchors.",
+    "contract_sha256": "64459e15acbab6037605d136b28a01cc33dce9444bbb1b2746a5fbce93ff840d",
+    "asset_sha256": {
+      "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-1.jpg": "fb23b760defe0bd29bdadc981714e2cef025b277fbec191f78c94777c5b858b4",
+      "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-2.jpg": "9e470f486140e979b5030bff94dd1427afd01d5891973d471f3728f966256304",
+      "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-3.jpg": "33b84dca7afbd18ef44ad5327a42351cc4841ca525825dbd9a9c75ecfe95d596",
+      "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-4.jpg": "39c27e7a001ce2ac9ddb685f678258a1b1341516f40631e36ed23a178b0f4d3f",
+      "assets/cartoon-hot-cocoa-mug-with-marshmallows-step-5.jpg": "074ff71bec892dffe100ec2b622de7b212920b4c0ef4f50060ca4cf100059b96",
+      "assets/cartoon-hot-cocoa-mug-with-marshmallows-finished-v1.jpg": "e97eef8229fc9cf8c80f7ea679b5c6334ef84452069371b80ec786b10c62a3c7"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "cup outline",
+          "handle and base"
+        ],
+        "observed_addition": "Connect a C-shaped handle to the reserved right edge and add a short base curve.",
+        "instruction_match": "The saved frame shows the added connect a c-shaped handle to the reserved right edge and add a short base curve. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "cup outline",
+          "handle and base",
+          "cocoa surface"
+        ],
+        "observed_addition": "Draw a shallow curved cocoa surface just below the rim, kept inside the mug.",
+        "instruction_match": "The saved frame shows the added draw a shallow curved cocoa surface just below the rim, kept inside the mug. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "cup outline",
+          "handle and base",
+          "cocoa surface",
+          "two marshmallows"
+        ],
+        "observed_addition": "Place exactly two small tilted marshmallow rectangles overlapping the cocoa surface.",
+        "instruction_match": "The saved frame shows the added place exactly two small tilted marshmallow rectangles overlapping the cocoa surface. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "cup outline",
+          "handle and base",
+          "cocoa surface",
+          "two marshmallows",
+          "steam curls and highlight"
+        ],
+        "observed_addition": "Add two short steam curls above the cup and a small shine dash on its left side.",
+        "instruction_match": "The saved frame shows the added add two short steam curls above the cup and a small shine dash on its left side. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "cup outline",
+          "handle and base",
+          "cocoa surface",
+          "two marshmallows",
+          "steam curls and highlight"
+        ],
+        "observed_addition": "Apply restrained color and texture to established contours only.",
+        "instruction_match": "The saved frame shows the added apply restrained color and texture to established contours only. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

@@ -2101,3 +2101,7 @@
 
 ## 2026-11-22 daily return note
 - Codex desktop automation published the current Day 180 marker lesson, `cartoon-folding-paper-fan`, from this Doodlea.day folder. Six saved crops and the rendered home, library, and tutorial pages were reviewed at desktop and mobile widths; the first sheet was rejected and retained privately. The one-current-lesson-per-site cadence remains active.
+
+## 2026-12-10 — Hot cocoa mug lesson (Codex)
+
+- Isolated worktree `.doodlea-day-2026-12-10` from origin/main. Added current Day 198 `cartoon-hot-cocoa-mug-with-marshmallows`; first raster sheet rejected for scale shift, second sheet cropped as square padded JPGs. Schema-v5 teaching 8.0/10 and saved finish 8.1/10; localhost readiness and rendered desktop/mobile tutorial, homepage, library QA passed. Removed one tracked unused marker icon derivative so the existing unused-assets gate passes. Original main checkout and its pending joystick draft were preserved. Harness: Codex; task: 2026-12-10 — Daily sketch and doodle lessons.
