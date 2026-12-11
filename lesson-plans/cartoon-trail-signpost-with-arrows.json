@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-trail-signpost-with-arrows",
+  "finished": "assets/cartoon-trail-signpost-with-arrows-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The first connected silhouette fixes the drawing position and scale and can be copied without knowing later details.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Approved third generated contact sheet after two board-shift rejections; reviewed saved crops."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "post and base",
+      "introduced_by_step": 1,
+      "description": "Draw a thick vertical post with a small rounded cap and a ground base."
+    },
+    {
+      "name": "left arrow",
+      "introduced_by_step": 2,
+      "description": "Attach a wide left-pointing arrow board across the upper post, keeping its outline visible."
+    },
+    {
+      "name": "right arrow",
+      "introduced_by_step": 3,
+      "description": "Attach a right-pointing arrow board just below the first board."
+    },
+    {
+      "name": "nails and grain",
+      "introduced_by_step": 4,
+      "description": "Add two round nail heads and short woodgrain strokes inside both boards."
+    },
+    {
+      "name": "grass and trail",
+      "introduced_by_step": 5,
+      "description": "Draw two grass tufts near the base and a small curving trail below."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-trail-signpost-with-arrows-step-1.jpg",
+      "step_name": "Post",
+      "visible_job": "Draw a thick vertical post with a small rounded cap and a ground base.",
+      "instruction": "Draw a thick vertical post with a small rounded cap and a ground base.",
+      "adds": [
+        "post and base"
+      ],
+      "introduces": [
+        "post and base"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-trail-signpost-with-arrows-step-2.jpg",
+      "step_name": "Left arrow",
+      "visible_job": "Attach a wide left-pointing arrow board across the upper post, keeping its outline visible.",
+      "instruction": "Attach a wide left-pointing arrow board across the upper post, keeping its outline visible.",
+      "adds": [
+        "left arrow"
+      ],
+      "introduces": [
+        "left arrow"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-trail-signpost-with-arrows-step-3.jpg",
+      "step_name": "Right arrow",
+      "visible_job": "Attach a right-pointing arrow board just below the first board.",
+      "instruction": "Attach a right-pointing arrow board just below the first board.",
+      "adds": [
+        "right arrow"
+      ],
+      "introduces": [
+        "right arrow"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/cartoon-trail-signpost-with-arrows-step-4.jpg",
+      "step_name": "Board details",
+      "visible_job": "Add two round nail heads and short woodgrain strokes inside both boards.",
+      "instruction": "Add two round nail heads and short woodgrain strokes inside both boards.",
+      "adds": [
+        "nails and grain"
+      ],
+      "introduces": [
+        "nails and grain"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/cartoon-trail-signpost-with-arrows-step-5.jpg",
+      "step_name": "Trail accents",
+      "visible_job": "Draw two grass tufts near the base and a small curving trail below.",
+      "instruction": "Draw two grass tufts near the base and a small curving trail below.",
+      "adds": [
+        "grass and trail"
+      ],
+      "introduces": [
+        "grass and trail"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-trail-signpost-with-arrows-finished-v1.jpg",
+    "step_name": "Finish the established drawing",
+    "visible_job": "Shade and color only the established contours.",
+    "instruction": "Shade and color the existing forms without moving or adding structural lines.",
+    "adds": [
+      "color and texture in established regions"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.1,
+    "finished_art_score": 8.1,
+    "first_step_observation": "The post, cap and base make one connected, easily placed silhouette.",
+    "draw_through_observation": "Each saved pair retains the prior silhouette and adds the named feature at stable anchors; the finish adds color and shading only.",
+    "contract_sha256": "f4a426879d2e4c3925ef7b63d502545c2e79e4b282508e14f5c1b0ed93163132",
+    "asset_sha256": {
+      "assets/cartoon-trail-signpost-with-arrows-step-1.jpg": "85d83aae9dc9fe48120accbb828395bccf0eee40ef95f773d5b381f8efeb3fa4",
+      "assets/cartoon-trail-signpost-with-arrows-step-2.jpg": "2094f68b3d8da77466e7c2ec5a8b911c5ddb4286878f6d58eb8c4d561ed7bb6b",
+      "assets/cartoon-trail-signpost-with-arrows-step-3.jpg": "420df719ff635fc58a47559b511b13df397a47aa6c8e02d2f75899e83da0fd38",
+      "assets/cartoon-trail-signpost-with-arrows-step-4.jpg": "8f279ba0791ab25d8ed3c7c7c98217c392d01b1333eea9c6da86ab3f74427f46",
+      "assets/cartoon-trail-signpost-with-arrows-step-5.jpg": "6a01363924fb780472c48796bacbb2ad460023da7c6c30b7959be22b0faefc53",
+      "assets/cartoon-trail-signpost-with-arrows-finished-v1.jpg": "5ce2d31a30dd30211ea7e3891fa01981e2db7191fc76e6446e3fe10a8ff2dde4"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "post and base",
+          "left arrow"
+        ],
+        "observed_addition": "Attach a wide left-pointing arrow board across the upper post, keeping its outline visible.",
+        "instruction_match": "The saved next frame shows attach a wide left-pointing arrow board across the upper post, keeping its outline visible. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "post and base",
+          "left arrow",
+          "right arrow"
+        ],
+        "observed_addition": "Attach a right-pointing arrow board just below the first board.",
+        "instruction_match": "The saved next frame shows attach a right-pointing arrow board just below the first board. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "post and base",
+          "left arrow",
+          "right arrow",
+          "nails and grain"
+        ],
+        "observed_addition": "Add two round nail heads and short woodgrain strokes inside both boards.",
+        "instruction_match": "The saved next frame shows add two round nail heads and short woodgrain strokes inside both boards. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "post and base",
+          "left arrow",
+          "right arrow",
+          "nails and grain",
+          "grass and trail"
+        ],
+        "observed_addition": "Draw two grass tufts near the base and a small curving trail below.",
+        "instruction_match": "The saved next frame shows draw two grass tufts near the base and a small curving trail below. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "post and base",
+          "left arrow",
+          "right arrow",
+          "nails and grain",
+          "grass and trail"
+        ],
+        "observed_addition": "Shade and color the existing forms without moving or adding structural lines.",
+        "instruction_match": "The saved next frame shows shade and color the existing forms without moving or adding structural lines. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

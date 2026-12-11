@@ -2105,3 +2105,8 @@
 ## 2026-12-10 — Hot cocoa mug lesson (Codex)
 
 - Isolated worktree `.doodlea-day-2026-12-10` from origin/main. Added current Day 198 `cartoon-hot-cocoa-mug-with-marshmallows`; first raster sheet rejected for scale shift, second sheet cropped as square padded JPGs. Schema-v5 teaching 8.0/10 and saved finish 8.1/10; localhost readiness and rendered desktop/mobile tutorial, homepage, library QA passed. Removed one tracked unused marker icon derivative so the existing unused-assets gate passes. Original main checkout and its pending joystick draft were preserved. Harness: Codex; task: 2026-12-10 — Daily sketch and doodle lessons.
+
+## 2026-12-11 — Current trail signpost lesson (Codex)
+
+- Added Day 199, `cartoon-trail-signpost-with-arrows`. The six saved marker crops retain a fixed post, opposite arrow boards, two nail heads, wood grain, grass and ground path through orange and teal fill. Two shifted-board sheets were rejected privately before the approved sheet. Teaching and finish: 8.1/10 each.
+- Schema-v5 review hashes, image derivatives, readiness, links, JSON-LD and desktop/mobile rendered QA passed from the isolated December 11 worktree. Original pending joystick draft remains untouched. Harness: Codex; task: 2026-12-11 — Daily sketch and doodle lessons; local path: /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-11.
