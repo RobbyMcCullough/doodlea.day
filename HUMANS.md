@@ -1,3 +1,7 @@
+## 2026-12-12 — Current daily lesson (Codex)
+
+- Added Doodlea Day 200, `cartoon-candy-cane-with-bow` from a six-panel cumulative raster sheet in bold coral and teal felt-tip marker. Saved crops and each adjacent transition were reviewed; teaching/finish 8.1/8.1. Schema-v5 plan, step-delta, full readiness, and desktop/mobile home, library and tutorial QA passed with no broken images or overflow. Work was done in a clean isolated worktree, preserving older pending drafts in the main checkout. Harness: Codex; task: 2026-12-12 — Daily sketch and doodle lessons; local path: /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-12.
+
 ## 2026-11-12 — Current juice box lesson (Codex)
 
 - Added Doodlea Day 172, `cartoon-juice-box-with-bendy-straw`, for November 12. Third six-panel marker sheet passed after two rejected sheets changed the roof or scale; failed sheets remain private. Saved crops retain the carton roof/front, right side, top seam and port, striped straw, and six-wedge fruit emblem through textured orange/teal/coral fill. Teaching 8.2/10; saved finish 8.2/10 for readable felt-tip texture, playful color and 15-minute scope. Schema-v5 hashes, readiness, diff check, and Cove desktop/mobile home, library and tutorial QA passed. One-current-lesson-per-site cadence remains active; no backfill. Harness: Codex; task: 2026-11-12 — Daily sketch and doodle lessons; local path: /Users/mybbor/Library/CloudStorage/Dropbox/websites/doodlea.day.

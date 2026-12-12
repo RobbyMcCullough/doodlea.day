@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-candy-cane-with-bow",
+  "finished": "assets/cartoon-candy-cane-with-bow-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The first connected cane silhouette establishes the final scale and direction in one copyable shape.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "First square sheet rejected for tall cells and excessive padding; second wide six-panel raster sheet approved."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "cane silhouette",
+      "introduced_by_step": 1,
+      "description": "Draw one thick upright J-shaped candy cane with a closed rounded tip."
+    },
+    {
+      "name": "bow loops",
+      "introduced_by_step": 2,
+      "description": "Attach two small bow loops around the straight section below the hook."
+    },
+    {
+      "name": "bow knot and tails",
+      "introduced_by_step": 3,
+      "description": "Add a center knot and two short ribbon tails attached to it."
+    },
+    {
+      "name": "hook stripes",
+      "introduced_by_step": 4,
+      "description": "Add four diagonal stripe boundaries around the hook."
+    },
+    {
+      "name": "stem stripes",
+      "introduced_by_step": 5,
+      "description": "Add two diagonal stripe boundaries below the bow."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-candy-cane-with-bow-step-1.jpg",
+      "step_name": "Cane Silhouette",
+      "visible_job": "Draw one thick upright J-shaped candy cane with a closed rounded tip.",
+      "instruction": "Draw one thick upright J-shaped candy cane with a closed rounded tip.",
+      "adds": [
+        "cane silhouette"
+      ],
+      "introduces": [
+        "cane silhouette"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-candy-cane-with-bow-step-2.jpg",
+      "step_name": "Bow Loops",
+      "visible_job": "Attach two small bow loops around the straight section below the hook.",
+      "instruction": "Attach two small bow loops around the straight section below the hook.",
+      "adds": [
+        "bow loops"
+      ],
+      "introduces": [
+        "bow loops"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-candy-cane-with-bow-step-3.jpg",
+      "step_name": "Bow Knot And Tails",
+      "visible_job": "Add a center knot and two short ribbon tails attached to it.",
+      "instruction": "Add a center knot and two short ribbon tails attached to it.",
+      "adds": [
+        "bow knot and tails"
+      ],
+      "introduces": [
+        "bow knot and tails"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/cartoon-candy-cane-with-bow-step-4.jpg",
+      "step_name": "Hook Stripes",
+      "visible_job": "Add four diagonal stripe boundaries around the hook.",
+      "instruction": "Add four diagonal stripe boundaries around the hook.",
+      "adds": [
+        "hook stripes"
+      ],
+      "introduces": [
+        "hook stripes"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/cartoon-candy-cane-with-bow-step-5.jpg",
+      "step_name": "Stem Stripes",
+      "visible_job": "Add two diagonal stripe boundaries below the bow.",
+      "instruction": "Add two diagonal stripe boundaries below the bow.",
+      "adds": [
+        "stem stripes"
+      ],
+      "introduces": [
+        "stem stripes"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-candy-cane-with-bow-finished-v1.jpg",
+    "step_name": "Color the established drawing",
+    "visible_job": "Color alternating established cane bands coral red and leave cream bands white; color the bow teal with visible marker texture.",
+    "instruction": "Color alternating established cane bands coral red and leave cream bands white; color the bow teal with visible marker texture.",
+    "adds": [
+      "shading and color on established contours"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.1,
+    "finished_art_score": 8.1,
+    "first_step_observation": "The first saved crop shows one connected silhouette at its final position and a clear shape a beginner can copy.",
+    "draw_through_observation": "All six saved crops were compared in order; each later image retains its earlier structural landmarks and the final adds only color or shading.",
+    "contract_sha256": "0f5c5a379edb44883cd975d96d6ef91d1aa467f0aa208b81a45ae31309f9b48d",
+    "asset_sha256": {
+      "assets/cartoon-candy-cane-with-bow-step-1.jpg": "1da5c4d197e199f5ad40af7e800c66c090c7ac56904a461e9d40ed20376aaa1f",
+      "assets/cartoon-candy-cane-with-bow-step-2.jpg": "43ea5a1856d925a4b153fe70f9d8cdb8c7e70bbd5eeea660fe83b5c2f06e1a63",
+      "assets/cartoon-candy-cane-with-bow-step-3.jpg": "772d4f4bdaeee6d7887e9f7c7fdc5a140498a954acf992f2b83da7b9a6864e17",
+      "assets/cartoon-candy-cane-with-bow-step-4.jpg": "d0e31f05188a7b95b5b395a72adbd9e595a64605c31d0d72354b6c6e06f7ffe3",
+      "assets/cartoon-candy-cane-with-bow-step-5.jpg": "5a40389afbcef9002876e2c87b7f3702788a711b693093ac178f9c3d45558e09",
+      "assets/cartoon-candy-cane-with-bow-finished-v1.jpg": "5d2293f8e7a965c7eebd6e6fac6d9f55f791e4e86ca09589ad73b7912396dad1"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "cane silhouette",
+          "bow loops"
+        ],
+        "observed_addition": "Two bow loops attach across the unchanged straight cane stem.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "cane silhouette",
+          "bow loops",
+          "bow knot and tails"
+        ],
+        "observed_addition": "A center knot and two short tails complete the bow around the same stem.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "cane silhouette",
+          "bow loops",
+          "bow knot and tails",
+          "hook stripes"
+        ],
+        "observed_addition": "Four curved stripe boundaries wrap the hook without moving the bow or cane.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "cane silhouette",
+          "bow loops",
+          "bow knot and tails",
+          "hook stripes",
+          "stem stripes"
+        ],
+        "observed_addition": "Two diagonal stripe boundaries cross the lower stem beneath the bow.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "cane silhouette",
+          "bow loops",
+          "bow knot and tails",
+          "hook stripes",
+          "stem stripes"
+        ],
+        "observed_addition": "Coral and teal marker strokes fill only the established cane bands and bow; all black structural marks remain visible.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
