@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-wrapped-gift-with-star-tag",
+  "finished": "assets/cartoon-wrapped-gift-with-star-tag-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The first saved outline is a large simple shape in its final position that a beginner can copy.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Six-panel raster sheet reviewed and cropped to square saved JPG masters."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "box outline",
+      "introduced_by_step": 1,
+      "description": "One bold nearly square gift box outline."
+    },
+    {
+      "name": "overhanging lid",
+      "introduced_by_step": 2,
+      "description": "One shallow lid band overhanging both box sides."
+    },
+    {
+      "name": "vertical ribbon",
+      "introduced_by_step": 3,
+      "description": "One centered ribbon strip running down the box and across the lid."
+    },
+    {
+      "name": "bow loops and knot",
+      "introduced_by_step": 4,
+      "description": "Two asymmetric bow loops connected by one central knot."
+    },
+    {
+      "name": "star tag and ground strokes",
+      "introduced_by_step": 5,
+      "description": "One five-point star hanging by a string and three separate ground strokes."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-wrapped-gift-with-star-tag-step-1.jpg",
+      "step_name": "Box outline",
+      "visible_job": "Draw a nearly square box with an imperfect bold black outline, leaving plenty of room above it for a lid and bow.",
+      "instruction": "Draw a nearly square box with an imperfect bold black outline, leaving plenty of room above it for a lid and bow.",
+      "adds": [
+        "box outline"
+      ],
+      "introduces": [
+        "box outline"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-wrapped-gift-with-star-tag-step-2.jpg",
+      "step_name": "Overhanging lid",
+      "visible_job": "Across the box top, draw a shallow lid band that overhangs both sides; keep its lower edge in front of the top box line.",
+      "instruction": "Across the box top, draw a shallow lid band that overhangs both sides; keep its lower edge in front of the top box line.",
+      "adds": [
+        "overhanging lid"
+      ],
+      "introduces": [
+        "overhanging lid"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-wrapped-gift-with-star-tag-step-3.jpg",
+      "step_name": "Vertical ribbon",
+      "visible_job": "Draw two close vertical lines down the box center for one ribbon strip, continuing the strip across the lid.",
+      "instruction": "Draw two close vertical lines down the box center for one ribbon strip, continuing the strip across the lid.",
+      "adds": [
+        "vertical ribbon"
+      ],
+      "introduces": [
+        "vertical ribbon"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/cartoon-wrapped-gift-with-star-tag-step-4.jpg",
+      "step_name": "Two bow loops and knot",
+      "visible_job": "At the lid center, draw one left bow loop and one right bow loop around a small central knot. Make the loops slightly different sizes.",
+      "instruction": "At the lid center, draw one left bow loop and one right bow loop around a small central knot. Make the loops slightly different sizes.",
+      "adds": [
+        "bow loops and knot"
+      ],
+      "introduces": [
+        "bow loops and knot"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/cartoon-wrapped-gift-with-star-tag-step-5.jpg",
+      "step_name": "Star tag and ground strokes",
+      "visible_job": "From the knot, curve a short string down to the right and hang one five-point star tag. Put three separate ground strokes below the box.",
+      "instruction": "From the knot, curve a short string down to the right and hang one five-point star tag. Put three separate ground strokes below the box.",
+      "adds": [
+        "star tag and ground strokes"
+      ],
+      "introduces": [
+        "star tag and ground strokes"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-wrapped-gift-with-star-tag-finished-v1.jpg",
+    "step_name": "Color the wrapped gift",
+    "visible_job": "Coral, teal and yellow marker fill colors only the established gift and tag.",
+    "instruction": "Let the black marker dry. Fill the established box coral, lid and star tag teal, and ribbon and bow yellow, leaving a few white paper streaks.",
+    "adds": [
+      "color and shading in established regions"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.0,
+    "finished_art_score": 8.1,
+    "first_step_observation": "The first saved crop shows one large clear shape with space for all later attachments.",
+    "draw_through_observation": "The six saved crops were inspected in sequence; the earlier structural contours persist and the final adds color or shading to established shapes.",
+    "asset_sha256": {
+      "assets/cartoon-wrapped-gift-with-star-tag-step-1.jpg": "49d5635d8614a34cfc32440936dc8a200e354242b185223d199be96446461902",
+      "assets/cartoon-wrapped-gift-with-star-tag-step-2.jpg": "be5ba353c133e4cf8681a64706351ea940238a0eb313be38a9108100795bc093",
+      "assets/cartoon-wrapped-gift-with-star-tag-step-3.jpg": "34f01653c7575e00831f06496fca3f3bd6cce87e637c151ea650af247fc89236",
+      "assets/cartoon-wrapped-gift-with-star-tag-step-4.jpg": "469ca7207108bbb9ef314f87d30d8dbf9ccc9918787dbb4809a97b52bf393e86",
+      "assets/cartoon-wrapped-gift-with-star-tag-step-5.jpg": "d0f94dbd52db8f56cded9a0c13f5dba5cf093e9c4791bb7f2e15f01d0b35f51b",
+      "assets/cartoon-wrapped-gift-with-star-tag-finished-v1.jpg": "3bda4c3f62e95fce84749202af97015c074f83ac0c12fac60730f317f12ca871"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "box outline",
+          "overhanging lid"
+        ],
+        "observed_addition": "Across the box top, draw a shallow lid band that overhangs both sides; keep its lower edge in front of the top box line.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "box outline",
+          "overhanging lid",
+          "vertical ribbon"
+        ],
+        "observed_addition": "Draw two close vertical lines down the box center for one ribbon strip, continuing the strip across the lid.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "box outline",
+          "overhanging lid",
+          "vertical ribbon",
+          "bow loops and knot"
+        ],
+        "observed_addition": "At the lid center, draw one left bow loop and one right bow loop around a small central knot. Make the loops slightly different sizes.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "box outline",
+          "overhanging lid",
+          "vertical ribbon",
+          "bow loops and knot",
+          "star tag and ground strokes"
+        ],
+        "observed_addition": "From the knot, curve a short string down to the right and hang one five-point star tag. Put three separate ground strokes below the box.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "box outline",
+          "overhanging lid",
+          "vertical ribbon",
+          "bow loops and knot",
+          "star tag and ground strokes"
+        ],
+        "observed_addition": "Coral, teal and yellow marker fill colors only the established gift and tag.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "contract_sha256": "6ba5ea0f4bc86a43c93c76e2f60f698cb27b2229d2b006a6c0368459a8c8479a"
+  }
+}
