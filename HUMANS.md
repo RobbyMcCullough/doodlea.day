@@ -1,3 +1,9 @@
+## 2026-12-14 — cartoon-shooting-star
+
+- Codex · 2026-12-14 — Daily sketch and doodle lessons · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-14
+- Day 202. Repaired the missing third stripe before coloring. First sheet retained privately. Teaching 8.7, finish 8.4. Four saved crops, all adjacent pairs, schema v5 and readiness passed. Homepage, library and tutorial passed at 1440 and 390 px (layout 8.5/10). Local HTTP served the isolated checkout because Cove points at the original.
+- Resume in lesson-plans/cartoon-shooting-star.json and scripts/build-tutorials.mjs. Older pending work preserved. No approved unpublished plan found for recovery.
+
 ## 2026-12-13 — Current cartoon wrapped gift with star tag lesson (Codex)
 
 - Added the December 13 current lesson from six saved raster crops. Adjacent panels and finished art reviewed; teaching 8.0/10, finish 8.1/10. Schema-v5 plan, readiness, localhost desktop/mobile homepage, library and tutorial QA passed. Original checkout drafts preserved in isolated worktrees. Harness: Codex; task: 2026-12-13 — Daily sketch and doodle lessons.

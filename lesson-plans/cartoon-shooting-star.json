@@ -1,0 +1,166 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-shooting-star",
+  "finished": "assets/cartoon-shooting-star-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One closed zigzag with five tips leaves a clear lower left corner for the tail. No lines cross inside the star.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Repaired four-panel raster sheet. The first sheet lacked a third channel before coloring and is kept in rejected-progressions."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "star",
+      "description": "Five rounded tips around a clear center in the upper right.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "tail",
+      "description": "Two curves running from the left and lower edges to a shared point.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "upper divider",
+      "description": "First interior arc from the star to the tail tip.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "lower divider",
+      "description": "Second interior arc below the first, sharing the tip.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Round the star points",
+      "instruction": "In the upper right, start at the top tip and work clockwise around five points. Soften each turn and close the outline, leaving the center empty.",
+      "visible_job": "In the upper right, start at the top tip and work clockwise around five points. Soften each turn and close the outline, leaving the center empty.",
+      "adds": [
+        "star"
+      ],
+      "introduces": [
+        "star"
+      ],
+      "requires_prior_elements": [],
+      "step": 1,
+      "asset": "assets/cartoon-shooting-star-step-1.jpg"
+    },
+    {
+      "step_name": "Sweep out a tail",
+      "instruction": "From the left edge of the star, sweep a long curve down to a point at the lower left. Bow a second curve back to the underside of the star.",
+      "visible_job": "From the left edge of the star, sweep a long curve down to a point at the lower left. Bow a second curve back to the underside of the star.",
+      "adds": [
+        "tail"
+      ],
+      "introduces": [
+        "tail"
+      ],
+      "requires_prior_elements": [
+        "star"
+      ],
+      "step": 2,
+      "asset": "assets/cartoon-shooting-star-step-2.jpg"
+    },
+    {
+      "step_name": "Split the trail",
+      "instruction": "Pull two curves from the star through the tail to its far tip. Squeeze the gaps as you go so all three stripes taper together.",
+      "visible_job": "Pull two curves from the star through the tail to its far tip. Squeeze the gaps as you go so all three stripes taper together.",
+      "adds": [
+        "upper divider",
+        "lower divider"
+      ],
+      "introduces": [
+        "upper divider",
+        "lower divider"
+      ],
+      "requires_prior_elements": [
+        "star",
+        "tail"
+      ],
+      "step": 3,
+      "asset": "assets/cartoon-shooting-star-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step_name": "Send the star flying",
+    "instruction": "Fill the star golden yellow, leaving a white glint. Follow the sweep of the tail with pink on top, orange in the middle and turquoise below.",
+    "visible_job": "Fill the star golden yellow, leaving a white glint. Follow the sweep of the tail with pink on top, orange in the middle and turquoise below.",
+    "adds": [
+      "color and tone on established forms"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "star",
+      "tail",
+      "upper divider",
+      "lower divider"
+    ],
+    "asset": "assets/cartoon-shooting-star-finished-v1.jpg",
+    "allowed_changes": [
+      "color and tone on established forms"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.7,
+    "finished_art_score": 8.4,
+    "first_step_observation": "Five distinct rounded tips fill the upper right. The white space below the left arm allows a long diagonal sweep.",
+    "draw_through_observation": "The unbroken star sits in front. Both tail edges stop at its outline, and the two interior arcs leave three clear channels for the markers.",
+    "contract_sha256": "80a4c57f0b092793f14f6ec98ee47bf7c30e95f606beb174cc6436157791c637",
+    "asset_sha256": {
+      "assets/cartoon-shooting-star-step-1.jpg": "65a367b5ae9d66208b2aebbcb62670642d027420fb8d12d69f5dcc4ca97b9a18",
+      "assets/cartoon-shooting-star-step-2.jpg": "5a5e77e3758b1163eed80196a01f0adf818d396adc89d67004048796070a942a",
+      "assets/cartoon-shooting-star-step-3.jpg": "59034e60fd29cf458728f9559635319bbc5602fa25a8fa074667223f84207dd2",
+      "assets/cartoon-shooting-star-finished-v1.jpg": "b721f7d5a6fc2eee5e51f1ed788b604c256a58cdc4e37de23212cf35b674080a"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "star",
+          "tail"
+        ],
+        "observed_addition": "A wide empty trail curves from behind the star to a sharp lower left tip.",
+        "instruction_match": "The two sweeps meet below the left arm and underneath the lower left point without crossing the star.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "star",
+          "tail",
+          "upper divider",
+          "lower divider"
+        ],
+        "observed_addition": "Two black curves divide the same broad trail into three white bands.",
+        "instruction_match": "Both strokes run from the lower left arm to the common tip, narrowing the gaps just as described.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "star",
+          "tail",
+          "upper divider",
+          "lower divider"
+        ],
+        "observed_addition": "Pink, orange and turquoise follow the three tapered spaces. A white glint breaks the yellow fill.",
+        "instruction_match": "The color order matches from top to bottom and each divider remains black.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
