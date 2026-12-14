@@ -1,3 +1,9 @@
+## 2026-12-14 — December 7–9 archive backfill
+
+- Codex · Daily sketch and doodle lessons · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-dec-backfill
+- doodlea.day archive in the sister-site project. New lessons in date order — cartoon-ravioli cartoon-igloo cartoon-cut-diamond. Resume in scripts/build-tutorials.mjs and lesson-plans/. December 14 remains featured. Original checkout drafts untouched.
+- Reviewed saved crops and transitions. All three readiness checks passed. Desktop and mobile layout 8.5/10 on localhost.
+
 ## 2026-12-14 — cartoon-shooting-star
 
 - Codex · 2026-12-14 — Daily sketch and doodle lessons · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-14

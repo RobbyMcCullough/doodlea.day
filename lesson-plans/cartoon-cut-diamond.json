@@ -1,0 +1,156 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-cut-diamond",
+  "finished": "assets/cartoon-cut-diamond-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A five-sided outline has a short top and two wide shoulders above a deep V.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on one square raster sheet."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "gem outline",
+      "description": "A five-sided outline has a short top and two wide shoulders above a deep V.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "crossbar",
+      "description": "One black line runs from shoulder to shoulder, parallel to the top.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "facet edges",
+      "description": "Two inside edges converge at the tip and leave a wide central triangle.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Cut the corners",
+      "instruction": "Draw a flat top. Angle each end down and outward a short distance. From these two shoulders, pull long lines down to a single point.",
+      "visible_job": "Draw a flat top. Angle each end down and outward a short distance. From these two shoulders, pull long lines down to a single point.",
+      "adds": [
+        "gem outline"
+      ],
+      "introduces": [
+        "gem outline"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/cartoon-cut-diamond-step-1.jpg",
+      "step": 1
+    },
+    {
+      "step_name": "Connect the shoulders",
+      "instruction": "Draw a straight line between the two widest corners. This leaves a shallow cap above a deep triangle.",
+      "visible_job": "Draw a straight line between the two widest corners. This leaves a shallow cap above a deep triangle.",
+      "adds": [
+        "crossbar"
+      ],
+      "introduces": [
+        "crossbar"
+      ],
+      "requires_prior_elements": [
+        "gem outline"
+      ],
+      "asset": "assets/cartoon-cut-diamond-step-2.jpg",
+      "step": 2
+    },
+    {
+      "step_name": "Split the triangle",
+      "instruction": "Start a quarter of the way across the bar and draw to the bottom point. Repeat from a quarter of the way in from the other side.",
+      "visible_job": "Start a quarter of the way across the bar and draw to the bottom point. Repeat from a quarter of the way in from the other side.",
+      "adds": [
+        "facet edges"
+      ],
+      "introduces": [
+        "facet edges"
+      ],
+      "requires_prior_elements": [
+        "gem outline",
+        "crossbar"
+      ],
+      "asset": "assets/cartoon-cut-diamond-step-3.jpg",
+      "step": 3
+    }
+  ],
+  "final_step": {
+    "step_name": "Save a flash of white",
+    "instruction": "Fill the cap pink, leaving a curved white dash and a dot near the upper left. Add lilac to both side wedges and magenta in the middle.",
+    "visible_job": "Fill the cap pink, leaving a curved white dash and a dot near the upper left. Add lilac to both side wedges and magenta in the middle.",
+    "adds": [
+      "three fills and shine"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "gem outline",
+      "crossbar",
+      "facet edges"
+    ],
+    "asset": "assets/cartoon-cut-diamond-finished-v1.jpg",
+    "allowed_changes": [
+      "three fills and shine"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.5,
+    "finished_art_score": 8.2,
+    "first_step_observation": "A five-sided outline has a short top and two wide shoulders above a deep V.",
+    "draw_through_observation": "The shoulder line links the widest points. Both inner diagonals converge at the original bottom tip and separate three color fields.",
+    "contract_sha256": "adb77cb720f78a2cd4bc4605bc968b64830d184eece7a3ac2e651f5e2770679b",
+    "asset_sha256": {
+      "assets/cartoon-cut-diamond-step-1.jpg": "21ced3f89cfb3d9f03665b38950cd92f0dc03a2812d3a4dec044fdd59840480b",
+      "assets/cartoon-cut-diamond-step-2.jpg": "200e587d347ecf7a0d542a829a55d17edbefe94b82fc0de846cbf1bbd90d1eb8",
+      "assets/cartoon-cut-diamond-step-3.jpg": "4dadc494a3cfc2ca07adc5c79d5348a8d47008ba95137b28c108a8293d87a442",
+      "assets/cartoon-cut-diamond-finished-v1.jpg": "59c57973cb29b0325775f21c20e4aefe7787b7680645619227f26805b82e2c7f"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "gem outline",
+          "crossbar"
+        ],
+        "observed_addition": "One black line runs from shoulder to shoulder, parallel to the top.",
+        "instruction_match": "The line touches both outer corners with no gaps.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "gem outline",
+          "crossbar",
+          "facet edges"
+        ],
+        "observed_addition": "Two inside edges converge at the tip and leave a wide central triangle.",
+        "instruction_match": "The short outer spans on the bar become narrow side facets.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "gem outline",
+          "crossbar",
+          "facet edges"
+        ],
+        "observed_addition": "A white stroke and dot break up the pink cap above lilac sides and a deep magenta center.",
+        "instruction_match": "The contrast between neighboring triangles gives the gem its shine.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

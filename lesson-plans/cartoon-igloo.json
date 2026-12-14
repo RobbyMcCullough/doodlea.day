@@ -1,0 +1,156 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-igloo",
+  "finished": "assets/cartoon-igloo-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A broad dome with short upright sides sits on a flat black base.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on one square raster sheet."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "ice dome",
+      "description": "A broad dome with short upright sides sits on a flat black base.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "tunnel arches",
+      "description": "Two centered arches share the baseline and enclose an even band.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "ice block seams",
+      "description": "Two horizontal levels and four short seams divide the ice without cutting into either arch.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Round the roof",
+      "instruction": "Draw a long level line. From one end, go straight up a little, then swing over the middle and back down to the other end.",
+      "visible_job": "Draw a long level line. From one end, go straight up a little, then swing over the middle and back down to the other end.",
+      "adds": [
+        "ice dome"
+      ],
+      "introduces": [
+        "ice dome"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/cartoon-igloo-step-1.jpg",
+      "step": 1
+    },
+    {
+      "step_name": "Nest two arches",
+      "instruction": "Stand an upside-down U on the middle of the base. Wrap a second, larger U around it, ending on the same line.",
+      "visible_job": "Stand an upside-down U on the middle of the base. Wrap a second, larger U around it, ending on the same line.",
+      "adds": [
+        "tunnel arches"
+      ],
+      "introduces": [
+        "tunnel arches"
+      ],
+      "requires_prior_elements": [
+        "ice dome"
+      ],
+      "asset": "assets/cartoon-igloo-step-2.jpg",
+      "step": 2
+    },
+    {
+      "step_name": "Stagger the joints",
+      "instruction": "Draw a line across the dome just above the arches. Add a lower line on each side that stops at the doorway. Divide each side of each row with one short upright stroke.",
+      "visible_job": "Draw a line across the dome just above the arches. Add a lower line on each side that stops at the doorway. Divide each side of each row with one short upright stroke.",
+      "adds": [
+        "ice block seams"
+      ],
+      "introduces": [
+        "ice block seams"
+      ],
+      "requires_prior_elements": [
+        "ice dome",
+        "tunnel arches"
+      ],
+      "asset": "assets/cartoon-igloo-step-3.jpg",
+      "step": 3
+    }
+  ],
+  "final_step": {
+    "step_name": "Cool the ice",
+    "instruction": "Fill the roof and blocks with aqua. Use bright blue between the arches and navy inside. Slip a flat blue oval beneath the base.",
+    "visible_job": "Fill the roof and blocks with aqua. Use bright blue between the arches and navy inside. Slip a flat blue oval beneath the base.",
+    "adds": [
+      "blue fills and ground shadow"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "ice dome",
+      "tunnel arches",
+      "ice block seams"
+    ],
+    "asset": "assets/cartoon-igloo-finished-v1.jpg",
+    "allowed_changes": [
+      "blue fills and ground shadow"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.5,
+    "finished_art_score": 8.2,
+    "first_step_observation": "A broad dome with short upright sides sits on a flat black base.",
+    "draw_through_observation": "The centered arches stay open as two rows wrap around them. Dark navy pushes the tunnel back behind the bright rim.",
+    "contract_sha256": "1a421e04cd3dcc4352a4a577f3bc3e94195720aea715b4ce159ba3630f03e136",
+    "asset_sha256": {
+      "assets/cartoon-igloo-step-1.jpg": "0b9d745649e7a613f33ab1da047d04f72ae51d00f150e2e6ca576a4f0a5dc5f1",
+      "assets/cartoon-igloo-step-2.jpg": "78cec4aa81ea2006bebfbe85504a927e91a44860100d0b632ae5bae75c94fe37",
+      "assets/cartoon-igloo-step-3.jpg": "e63ecf118328cd2311a93ff2aca71f3255715103d6b88f3b79c5ea34ccf39b44",
+      "assets/cartoon-igloo-finished-v1.jpg": "948cb59f540e31279da44b7ef40bd77ff9e08805da918a18dbd379a37e990c6f"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "ice dome",
+          "tunnel arches"
+        ],
+        "observed_addition": "Two centered arches share the baseline and enclose an even band.",
+        "instruction_match": "The inner arch leaves a clear opening for a dark fill.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "ice dome",
+          "tunnel arches",
+          "ice block seams"
+        ],
+        "observed_addition": "Two horizontal levels and four short seams divide the ice without cutting into either arch.",
+        "instruction_match": "The bottom joints sit farther apart than the upper pair.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "ice dome",
+          "tunnel arches",
+          "ice block seams"
+        ],
+        "observed_addition": "Aqua ice surrounds the bright blue arch, navy opening and low blue shadow.",
+        "instruction_match": "All four short seams stay visible above the shadow.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

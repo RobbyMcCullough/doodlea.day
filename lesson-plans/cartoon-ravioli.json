@@ -1,0 +1,156 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-ravioli",
+  "finished": "assets/cartoon-ravioli-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "Five bumps run across the top of a rounded square with matching ripples below.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on one square raster sheet."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "scalloped square",
+      "description": "Five bumps run across the top of a rounded square with matching ripples below.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "filling pocket",
+      "description": "A bold circle sits inside the scallops with a clear border on all sides.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "eyes and smile",
+      "description": "Two round eyes sit above a centered U inside the unchanged pocket.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Crimp the edges",
+      "instruction": "Draw five connected humps across the top. Turn the last one around the corner and continue down, across and back up to close a square.",
+      "visible_job": "Draw five connected humps across the top. Turn the last one around the corner and continue down, across and back up to close a square.",
+      "adds": [
+        "scalloped square"
+      ],
+      "introduces": [
+        "scalloped square"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/cartoon-ravioli-step-1.jpg",
+      "step": 1
+    },
+    {
+      "step_name": "Make room for filling",
+      "instruction": "Draw a circle inside the square. Leave a narrow strip of pasta between the circle and the dips in the outline.",
+      "visible_job": "Draw a circle inside the square. Leave a narrow strip of pasta between the circle and the dips in the outline.",
+      "adds": [
+        "filling pocket"
+      ],
+      "introduces": [
+        "filling pocket"
+      ],
+      "requires_prior_elements": [
+        "scalloped square"
+      ],
+      "asset": "assets/cartoon-ravioli-step-2.jpg",
+      "step": 2
+    },
+    {
+      "step_name": "Give it a grin",
+      "instruction": "Place two black dots level with each other near the middle of the circle. Add a short U just below them.",
+      "visible_job": "Place two black dots level with each other near the middle of the circle. Add a short U just below them.",
+      "adds": [
+        "eyes and smile"
+      ],
+      "introduces": [
+        "eyes and smile"
+      ],
+      "requires_prior_elements": [
+        "scalloped square",
+        "filling pocket"
+      ],
+      "asset": "assets/cartoon-ravioli-step-3.jpg",
+      "step": 3
+    }
+  ],
+  "final_step": {
+    "step_name": "Toast the bottom edge",
+    "instruction": "Color the pasta yellow. Trace an orange band inside the bottom waves, then add a pink oval below each eye and slightly to the outside.",
+    "visible_job": "Color the pasta yellow. Trace an orange band inside the bottom waves, then add a pink oval below each eye and slightly to the outside.",
+    "adds": [
+      "golden fill and blush"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "scalloped square",
+      "filling pocket",
+      "eyes and smile"
+    ],
+    "asset": "assets/cartoon-ravioli-finished-v1.jpg",
+    "allowed_changes": [
+      "golden fill and blush"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.5,
+    "finished_art_score": 8.2,
+    "first_step_observation": "Five bumps run across the top of a rounded square with matching ripples below.",
+    "draw_through_observation": "The five top humps stay in place as the inner circle and face appear. Orange follows the bottom waves without covering the black rim.",
+    "contract_sha256": "bee0edf4d826e7556dfb8bb8330485fce235d57361041235f3e3846d0b5acac2",
+    "asset_sha256": {
+      "assets/cartoon-ravioli-step-1.jpg": "caa0171b27a2d691bc5b81270f1d0986d1ab5398d54339cb8508c96b4a5b9b1f",
+      "assets/cartoon-ravioli-step-2.jpg": "73340101d113c7cd9a49e4ab75276154f65fe14eff775d2f582ed634bea9c219",
+      "assets/cartoon-ravioli-step-3.jpg": "cfba65cc49c7f9253bcd89e73b14ad74db40fec1b340189ab1bbb4aced1092f0",
+      "assets/cartoon-ravioli-finished-v1.jpg": "5091c01f5e6bd68b227ba330c36897ec829f4b2004f925246385faf0c26d775d"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "scalloped square",
+          "filling pocket"
+        ],
+        "observed_addition": "A bold circle sits inside the scallops with a clear border on all sides.",
+        "instruction_match": "The corners stay wider than the gaps at the side midpoints.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "scalloped square",
+          "filling pocket",
+          "eyes and smile"
+        ],
+        "observed_addition": "Two round eyes sit above a centered U inside the unchanged pocket.",
+        "instruction_match": "The short smile leaves room for two cheeks.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "scalloped square",
+          "filling pocket",
+          "eyes and smile"
+        ],
+        "observed_addition": "Golden yellow fills both shapes, with orange along the bottom and pink ovals beside the smile.",
+        "instruction_match": "The lower orange band echoes each wave and the eyes remain sharp.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
