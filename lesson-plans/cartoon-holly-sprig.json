@@ -1,0 +1,209 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-holly-sprig",
+  "finished": "assets/cartoon-holly-sprig-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One small circle below center sets the size of both neighbors and leaves the top open for leaves.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels in drafts/cartoon-holly-sprig/sheet.png. Direct drawing with no guides."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "front berry",
+      "description": "Low center circle in front of its two neighbors.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "left berry",
+      "description": "Upper left round form stops at the front outline.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right berry",
+      "description": "Upper right berry touches the cluster without crossing it.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left leaf",
+      "description": "Scalloped blade reaches upper left behind the cluster.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right leaf",
+      "description": "Scalloped blade reaches upper right behind the cluster.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "left vein",
+      "description": "Single sweep toward left tip.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right vein",
+      "description": "Single sweep toward right tip.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "shared seam",
+      "introduced_by_step": 3,
+      "description": "Short upright line rises from the notch between the two back berries."
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Place the front berry",
+      "instruction": "Draw one circle centered about four fifths of the way down your page. Make it a quarter of the page width. Leave the inside white.",
+      "visible_job": "Draw one circle centered about four fifths of the way down your page. Make it a quarter of the page width. Leave the inside white.",
+      "adds": [
+        "front berry"
+      ],
+      "introduces": [
+        "front berry"
+      ],
+      "requires_prior_elements": [],
+      "step": 1,
+      "asset": "assets/cartoon-holly-sprig-step-1.jpg"
+    },
+    {
+      "step_name": "Tuck in two more berries",
+      "instruction": "From the top of the first berry, loop up and around to its right edge. Start on the left side of the first berry and curve up and over until you touch the new berry.",
+      "visible_job": "From the top of the first berry, loop up and around to its right edge. Start on the left side of the first berry and curve up and over until you touch the new berry.",
+      "adds": [
+        "left berry",
+        "right berry"
+      ],
+      "introduces": [
+        "left berry",
+        "right berry"
+      ],
+      "requires_prior_elements": [
+        "front berry"
+      ],
+      "step": 2,
+      "asset": "assets/cartoon-holly-sprig-step-2.jpg"
+    },
+    {
+      "step_name": "Fan out the leaves",
+      "instruction": "Draw a short line up from the notch between the back berries. From its top, link three scoops to a point high on the left. Scoop back three times to the left berry. Repeat on the right, then sweep a vein from each berry toward its leaf tip.",
+      "visible_job": "Draw a short line up from the notch between the back berries. From its top, link three scoops to a point high on the left. Scoop back three times to the left berry. Repeat on the right, then sweep a vein from each berry toward its leaf tip.",
+      "adds": [
+        "left leaf",
+        "right leaf",
+        "left vein",
+        "right vein",
+        "shared seam"
+      ],
+      "introduces": [
+        "left leaf",
+        "right leaf",
+        "left vein",
+        "right vein",
+        "shared seam"
+      ],
+      "requires_prior_elements": [
+        "front berry",
+        "left berry",
+        "right berry"
+      ],
+      "step": 3,
+      "asset": "assets/cartoon-holly-sprig-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step_name": "Make the berries shine",
+    "instruction": "Follow the left leaf with emerald strokes and the right with lime. Fill each berry red, steering around a short white curve on its upper left.",
+    "visible_job": "Follow the left leaf with emerald strokes and the right with lime. Fill each berry red, steering around a short white curve on its upper left.",
+    "adds": [
+      "color and tone on established forms"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "front berry",
+      "left berry",
+      "right berry",
+      "left leaf",
+      "right leaf",
+      "left vein",
+      "right vein",
+      "shared seam"
+    ],
+    "asset": "assets/cartoon-holly-sprig-finished-v1.jpg",
+    "allowed_changes": [
+      "color and tone on established forms"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.4,
+    "finished_art_score": 8.6,
+    "first_step_observation": "A single thick ring sits about four fifths down the page with generous space for the leaf fan above.",
+    "draw_through_observation": "Building the right berry before the left gives the correct overlap. Three scoops on each side of each blade return to the berry edges. The center join stays clear.",
+    "contract_sha256": "ceafbe53911d82259864b22b9a5bdb76dd299262d2c771e5f45aa52a43f4dc69",
+    "asset_sha256": {
+      "assets/cartoon-holly-sprig-step-1.jpg": "dca941a32ebd8272360eb04335e97af1582d167bf9658cb8eff50dae9be27e2d",
+      "assets/cartoon-holly-sprig-step-2.jpg": "ce46eb3337c6f86382a387add29152c39835acc0a84e6eb8a7a9494e0a001fe3",
+      "assets/cartoon-holly-sprig-step-3.jpg": "6903c163be2271c9179847bf66b686e7092ffbbc763c852dcb444885e681afea",
+      "assets/cartoon-holly-sprig-finished-v1.jpg": "e28f8e8e1dee080969846e228aa1604e16f8daa81c19feaac811df9bf57995ce"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "front berry",
+          "right berry",
+          "left berry"
+        ],
+        "observed_addition": "Two rounded arcs tuck behind the first circle in a compact triangle.",
+        "instruction_match": "The left arc stops against the right one while the lowest berry keeps its full outline.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "front berry",
+          "right berry",
+          "left berry",
+          "shared seam",
+          "left leaf",
+          "right leaf",
+          "left vein",
+          "right vein"
+        ],
+        "observed_addition": "A short upright seam branches into two pointed leaves with one curved vein each.",
+        "instruction_match": "Six scoops per blade run between the central join and a berry. Each vein rises from a rear berry and stops short of its tip.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "front berry",
+          "right berry",
+          "left berry",
+          "shared seam",
+          "left leaf",
+          "right leaf",
+          "left vein",
+          "right vein"
+        ],
+        "observed_addition": "Emerald fills the left leaf and lime fills the right. The three berries turn red.",
+        "instruction_match": "White crescents remain at the upper left of all three berries. Black veins and the short seam still divide the green fills.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "finished_art_observation": "The emerald and lime halves separate at thumbnail size. Diagonal marker grain and three curved glints keep the red cluster bright against the heavy contours."
+  }
+}

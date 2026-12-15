@@ -1,3 +1,10 @@
+## 2026-12-15 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-15
+- Day 203 · cartoon-holly-sprig. Resume in scripts/build-tutorials.mjs and lesson-plans/cartoon-holly-sprig.json. Original checkout and pending draft preserved.
+- Saved adjacent crops reviewed. Teaching 8.4/10. Building the right berry before the left gives the correct overlap. Three scoops on each side of each blade return to the berry edges. The center join stays clear. Finish 8.6/10. The emerald and lime halves separate at thumbnail size. Diagonal marker grain and three curved glints keep the red cluster bright against the heavy contours.
+- Schema v5 and readiness passed. Cove served the older checkout. Localhost home, library and tutorial at 1440 and 390 px passed. Layout 8.5/10 with a single subject line and clear step art. Check the deployment workflow for this commit when resuming.
+
 ## 2026-12-14 — December 7–9 archive backfill
 
 - Codex · Daily sketch and doodle lessons · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-dec-backfill
