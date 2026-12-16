@@ -6,7 +6,15 @@
     <atom:link href="https://doodlea.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily marker doodle lessons that build drawing confidence through small, playful art practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw earmuffs</title>
+      <link>https://doodlea.day/tutorials/cartoon-earmuffs.html</link>
+      <guid isPermaLink="true">https://doodlea.day/tutorials/cartoon-earmuffs.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw earmuffs with two fluffy pink pads and a turquoise headband. Practice smooth marker curves and bright felt-tip fills in four steps.</description>
+      <media:content url="https://doodlea.day/assets/cartoon-earmuffs-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a holly sprig</title>
       <link>https://doodlea.day/tutorials/cartoon-holly-sprig.html</link>

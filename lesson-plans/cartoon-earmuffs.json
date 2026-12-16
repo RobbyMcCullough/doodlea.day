@@ -1,0 +1,193 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-earmuffs",
+  "finished": "assets/cartoon-earmuffs-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "Two soft loops in the bottom half set the gap. Small uneven bumps are easy to repeat without precise measurements.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells in drafts/cartoon-earmuffs/sheet.png, read across then down. All contour lines stay."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "left",
+      "introduced_by_step": 1,
+      "description": "Closed bumpy oval low on the left"
+    },
+    {
+      "name": "right",
+      "introduced_by_step": 1,
+      "description": "Matching bumpy oval low on the right"
+    },
+    {
+      "name": "outer",
+      "introduced_by_step": 2,
+      "description": "High arch joining the pad tops"
+    },
+    {
+      "name": "inner",
+      "introduced_by_step": 2,
+      "description": "Second lower arch landing inside the first pair of joins"
+    },
+    {
+      "name": "left center",
+      "introduced_by_step": 3,
+      "description": "Smooth oval inside the left pad"
+    },
+    {
+      "name": "right center",
+      "introduced_by_step": 3,
+      "description": "Smooth oval inside the right pad"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-earmuffs-step-1.jpg",
+      "step_name": "Bounce around two pads",
+      "visible_job": "Outline two fluffy ovals side by side.",
+      "instruction": "Low on the left, draw a plump upright oval out of little connected bumps. Make a partner on the right with its bottom at the same height. Leave about half a pad width between them.",
+      "adds": [
+        "left",
+        "right"
+      ],
+      "introduces": [
+        "left",
+        "right"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-earmuffs-step-2.jpg",
+      "step_name": "Bridge the gap",
+      "visible_job": "Connect the two pad tops with a broad curved band.",
+      "instruction": "Sweep a big upside-down U from the top of the left pad to the top of the right. Start just inside the right join and follow the arch back to the left pad, keeping an even space between the lines.",
+      "adds": [
+        "outer",
+        "inner"
+      ],
+      "introduces": [
+        "outer",
+        "inner"
+      ],
+      "requires_prior_elements": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-earmuffs-step-3.jpg",
+      "step_name": "Nest the centers",
+      "visible_job": "Place a smooth core inside each bumpy pad.",
+      "instruction": "Draw a smaller smooth oval in the middle of each pad. Leave a thick ring of fluff all the way around each oval.",
+      "adds": [
+        "left center",
+        "right center"
+      ],
+      "introduces": [
+        "left center",
+        "right center"
+      ],
+      "requires_prior_elements": [
+        "left",
+        "right",
+        "outer",
+        "inner"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/cartoon-earmuffs-finished-v1.jpg",
+    "step_name": "Warm up the fluff",
+    "visible_job": "Fill the rims pink, the centers yellow and the band turquoise.",
+    "instruction": "Run turquoise strokes along the curve of the band. Fill both fluffy rings hot pink, pushing the marker tip out into each bump. Sweep yellow across the two smooth centers.",
+    "adds": [
+      "Fill the rims pink, the centers yellow and the band turquoise."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "left",
+      "right",
+      "outer",
+      "inner",
+      "left center",
+      "right center"
+    ],
+    "allowed_changes": [
+      "Fill the rims pink, the centers yellow and the band turquoise."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.7,
+    "finished_art_score": 8.3,
+    "first_step_observation": "Two tall scalloped loops sit low and level with a narrow opening between them. The large clear area above fits the full arch.",
+    "draw_through_observation": "The upper bumps give landing points for both arches. The contrast between smooth centers and uneven rims is clear even before the pink goes in.",
+    "finished_art_observation": "The fuchsia edges stand apart from the yellow cores at card size. Darker turquoise at both joins and streaks through the yellow show the marker passes. Side margins are narrow but complete.",
+    "contract_sha256": "e51687ddce16a997ad003129d479f3cb0c1f9f2ddf5a1753aab8f721f6205025",
+    "asset_sha256": {
+      "assets/cartoon-earmuffs-step-1.jpg": "8b93fc4bde59cab3a1eb6539aa2330a545fb27f431ba66f24d39c8f4387e1e8e",
+      "assets/cartoon-earmuffs-step-2.jpg": "c822a6bb8649279a14d5301c5473a2711d5f4b9d468d3a309a4094c2c132d6d9",
+      "assets/cartoon-earmuffs-step-3.jpg": "e0c455b07c5546fa4628fecebda39ba1ca9b6b2d25fd381b2f98a004f5d7b62f",
+      "assets/cartoon-earmuffs-finished-v1.jpg": "88088c4187c0854ddcf65228dbcf4e9b34f1fb9920f5e1d7117bc9a7ea0cbd7f"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "left",
+          "right",
+          "outer",
+          "inner"
+        ],
+        "observed_addition": "Two concentric arches span the open area above the pads.",
+        "instruction_match": "The outside arc touches the upper outer bumps. The second one lands closer to the center on each pad without crossing the fluff.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "left",
+          "right",
+          "outer",
+          "inner",
+          "left center",
+          "right center"
+        ],
+        "observed_addition": "One smooth tall loop appears inside each scalloped outline.",
+        "instruction_match": "Both loops follow the vertical axis and leave a broad white rim. Neither loop touches the band.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "left",
+          "right",
+          "outer",
+          "inner",
+          "left center",
+          "right center"
+        ],
+        "observed_addition": "The band turns turquoise above two vivid pink rims with lemon yellow centers.",
+        "instruction_match": "The strokes follow the arch, deepen near the joins and reach each bump. Both smooth black borders still enclose the yellow.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

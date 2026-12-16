@@ -1,3 +1,10 @@
+## 2026-12-16 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-16
+- Day 204 · cartoon-earmuffs. Resume in scripts/build-tutorials.mjs and lesson-plans/cartoon-earmuffs.json. Owner checkout and pending draft preserved. First marker sheet accepted.
+- All three saved transitions reviewed. Teaching 8.7/10. The upper bumps give landing points for both arches. The contrast between smooth centers and uneven rims is clear even before the pink goes in. Finish 8.3/10. The fuchsia edges stand apart from the yellow cores at card size. Darker turquoise at both joins and streaks through the yellow show the marker passes. Side margins are narrow but complete.
+- Schema v5 and readiness passed. Cove stale. Localhost home, library and lesson checked at 1440×1000 and 390×844. Layout 8.5/10. The single word stays intact and the outer pink edges clear the card on mobile. See this commit’s deploy workflow and automation log for production evidence.
+
 ## 2026-12-15 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-15
