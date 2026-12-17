@@ -1,0 +1,232 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-windsock",
+  "finished": "assets/cartoon-windsock-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One tall narrow loop left of center fixes the opening. The blank area to the right fits the longer fabric tube.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells in drafts/cartoon-windsock/sheet.png, read across then down. All contour lines stay. Offset the right column crop 12 pixels left to align the oval between cells."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "mouth",
+      "introduced_by_step": 1,
+      "description": "Closed upright oval left of center"
+    },
+    {
+      "name": "top",
+      "introduced_by_step": 2,
+      "description": "Upper fabric edge from the oval top"
+    },
+    {
+      "name": "bottom",
+      "introduced_by_step": 2,
+      "description": "Lower edge from the oval base"
+    },
+    {
+      "name": "tail",
+      "introduced_by_step": 2,
+      "description": "Short closure at the right"
+    },
+    {
+      "name": "pole",
+      "introduced_by_step": 3,
+      "description": "Vertical post on the left"
+    },
+    {
+      "name": "top cord",
+      "introduced_by_step": 3,
+      "description": "Cord sloping down from near the top of the post to the upper left rim"
+    },
+    {
+      "name": "bottom cord",
+      "introduced_by_step": 3,
+      "description": "Cord sloping up from below mouth level to the lower left rim"
+    },
+    {
+      "name": "first arc",
+      "introduced_by_step": 3,
+      "description": "Stripe edge near the mouth"
+    },
+    {
+      "name": "second arc",
+      "introduced_by_step": 3,
+      "description": "Middle curved division joining the two fabric edges"
+    },
+    {
+      "name": "third arc",
+      "introduced_by_step": 3,
+      "description": "Stripe edge near the tail"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-windsock-step-1.jpg",
+      "step_name": "Open the mouth",
+      "visible_job": "Set a tall oval high on the left.",
+      "instruction": "Start about a third of the way across the page, a little above the middle. Loop a tall oval there, about twice as high as it is wide. Leave a strip of paper on its left as wide as the oval.",
+      "adds": [
+        "mouth"
+      ],
+      "introduces": [
+        "mouth"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-windsock-step-2.jpg",
+      "step_name": "Catch the breeze",
+      "visible_job": "Taper the tube and close its narrow end.",
+      "instruction": "Sweep right from the top of the oval, letting the line dip gently. From the bottom, wave a second line up toward the first. When the gap is about a third of the oval’s height, round off the end to join them.",
+      "adds": [
+        "top",
+        "bottom",
+        "tail"
+      ],
+      "introduces": [
+        "top",
+        "bottom",
+        "tail"
+      ],
+      "requires_prior_elements": [
+        "mouth"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-windsock-step-3.jpg",
+      "step_name": "Rig the striped sock",
+      "visible_job": "Connect the mouth to a pole and divide the cloth into four bands.",
+      "instruction": "Draw a skinny post on the left with a rounded top just above the oval and a flat foot near the bottom of the page. From the upper and lower left bends of the oval, angle two short cords apart to meet the post. Across the sock, draw three curves that bow right from top edge to bottom.",
+      "adds": [
+        "pole",
+        "top cord",
+        "bottom cord",
+        "first arc",
+        "second arc",
+        "third arc"
+      ],
+      "introduces": [
+        "pole",
+        "top cord",
+        "bottom cord",
+        "first arc",
+        "second arc",
+        "third arc"
+      ],
+      "requires_prior_elements": [
+        "mouth",
+        "top",
+        "bottom",
+        "tail"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/cartoon-windsock-finished-v1.jpg",
+    "step_name": "Flash orange in the wind",
+    "visible_job": "Alternate orange with white and fill the opening and pole.",
+    "instruction": "Starting next to the opening, fill the first and third bands orange. Leave the other two white. Pull diagonal blue strokes across the inside of the oval and run turquoise down the pole.",
+    "adds": [
+      "Alternate orange with white and fill the opening and pole."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "mouth",
+      "top",
+      "bottom",
+      "tail",
+      "pole",
+      "top cord",
+      "bottom cord",
+      "first arc",
+      "second arc",
+      "third arc"
+    ],
+    "allowed_changes": [
+      "Alternate orange with white and fill the opening and pole."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.3,
+    "finished_art_score": 8.5,
+    "first_step_observation": "An upright black oval sits a little above midheight on the left. The empty strip to its left is wide enough for the post and cords.",
+    "draw_through_observation": "The top and bottom joins make the taper easy to start. The rigging step takes more work, but each cord has its own landing point and the right rim models the bend of all three divisions.",
+    "finished_art_observation": "The blue opening reads as a hollow against the orange, with visible diagonal marker passes. Two white bands and the open gap beside the tall turquoise post keep the heavy outline legible.",
+    "contract_sha256": "95b7d20a18b598c5cc70e2c06eb31c7dabddad20cd1f7a012d17ca11b237f91f",
+    "asset_sha256": {
+      "assets/cartoon-windsock-step-1.jpg": "f04e07803923aca17ca2553f1ca1f56fb1943b2fac84ad86e55b47a342a6f9ba",
+      "assets/cartoon-windsock-step-2.jpg": "1d9c8cdd75c9a63648c5d2e2576715d141f051b36d5108606451bacf03b14fbe",
+      "assets/cartoon-windsock-step-3.jpg": "bf65b2c6b81412fda5b9a8f5bfdbef249d4f1f6c44f6cde407d7dfd7161b98e9",
+      "assets/cartoon-windsock-finished-v1.jpg": "6209e1522465c743eaa85cbdde9517f6336dc968e31784b1b8ef83263fa9c4f3"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "mouth",
+          "top",
+          "bottom",
+          "tail"
+        ],
+        "observed_addition": "Two rippling edges taper to a short round end at right.",
+        "instruction_match": "Both edges start at the oval and leave its full loop intact. The tail is about a third as tall as the mouth.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "mouth",
+          "top",
+          "bottom",
+          "tail",
+          "pole",
+          "top cord",
+          "bottom cord",
+          "first arc",
+          "second arc",
+          "third arc"
+        ],
+        "observed_addition": "A round-topped post and two short ties appear beside four empty fabric bands.",
+        "instruction_match": "The cords fan apart toward the post. All three divisions bend to the right and get progressively shorter. The end stays closed.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "mouth",
+          "top",
+          "bottom",
+          "tail",
+          "pole",
+          "top cord",
+          "bottom cord",
+          "first arc",
+          "second arc",
+          "third arc"
+        ],
+        "observed_addition": "Blue strokes fill the oval and turquoise fills the post. Two orange stripes alternate with paper white.",
+        "instruction_match": "The first and third spaces take orange. The white tail, two black ties and three bowed dividing lines stay clear.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

@@ -1,3 +1,10 @@
+## 2026-12-17 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-17
+- Day 205 · cartoon-windsock. See scripts/build-tutorials.mjs and lesson-plans/cartoon-windsock.json. Original checkout and pending draft preserved.
+- First raster sheet approved. All three saved transitions reviewed. Teaching 8.3/10. The top and bottom joins make the taper easy to start. The rigging step takes more work, but each cord has its own landing point and the right rim models the bend of all three divisions. Finish 8.5/10. The blue opening reads as a hollow against the orange, with visible diagonal marker passes. Two white bands and the open gap beside the tall turquoise post keep the heavy outline legible.
+- Expanded short landmark descriptions and rechecked the crops. Schema v5 and readiness passed. Cove served stale pages. Localhost home, library and tutorial passed at 1440×1000 and 390×844. Layout 8.7/10. The whole pole and tail fit, and windsock stays together over its underline. See the deploy run for this commit and automation log for live checks.
+
 ## 2026-12-16 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-16
