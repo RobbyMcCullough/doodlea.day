@@ -1,3 +1,10 @@
+## 2026-12-18 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-18
+- Day 206 · cartoon-heart-sweater · scripts/build-tutorials.mjs and lesson-plans/cartoon-heart-sweater.json. Owner work preserved in primary checkout.
+- First raster sheet approved with equal padding around each cell. Reviewed all three saved transitions. Teaching 8.5/10. Each wrist turns back to the tall rectangle above halfway. The wedges under the sleeves make the angles easy to check. The neck and hem give the heart two clear limits. Finish 8.7/10. The red heart stands out against the streaks of teal. The repeated yellow at the wrists, neck and hem holds the silhouette together, with clear space beyond both cuffs.
+- Schema v5, readiness and localhost home, library and lesson passed at 1440×1000 and 390×844. Cove was stale and Trends returned 429. Layout 8.8/10. Both cuffs clear the edges on mobile and the heart stays clear at step size. See automation memory for push and live checks.
+
 ## 2026-12-17 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-17

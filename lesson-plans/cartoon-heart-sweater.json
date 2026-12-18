@@ -1,0 +1,210 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-heart-sweater",
+  "finished": "assets/cartoon-heart-sweater-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A single upright rectangle gives four corners to aim for. Both long sides become seams and leave equal space outside for sleeves.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells in drafts/cartoon-heart-sweater/sheet.png, read across then down. All contour lines stay. Full square cells with equal white padding on all sides. No guides or overlapping parts."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "body",
+      "introduced_by_step": 1,
+      "description": "Central upright soft rectangle with closed top and bottom"
+    },
+    {
+      "name": "left sleeve",
+      "introduced_by_step": 2,
+      "description": "Left sleeve sloping down from the upper left corner"
+    },
+    {
+      "name": "right sleeve",
+      "introduced_by_step": 2,
+      "description": "Right sleeve sloping down from the upper right corner"
+    },
+    {
+      "name": "neck",
+      "introduced_by_step": 3,
+      "description": "Small curved neckline centered on the top edge"
+    },
+    {
+      "name": "left cuff",
+      "introduced_by_step": 3,
+      "description": "Short seam parallel to the left wrist edge"
+    },
+    {
+      "name": "right cuff",
+      "introduced_by_step": 3,
+      "description": "Short seam parallel to the right wrist edge"
+    },
+    {
+      "name": "hem",
+      "introduced_by_step": 3,
+      "description": "Horizontal line above the lower edge of the body"
+    },
+    {
+      "name": "heart",
+      "introduced_by_step": 3,
+      "description": "Large centered heart with its point above the hem"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-heart-sweater-step-1.jpg",
+      "step_name": "Block in the sweater",
+      "visible_job": "Draw the torso as a soft rectangle.",
+      "instruction": "Draw an upright rectangle in the middle of the page, about three units wide and four high. Round the corners a little. Leave a space wider than half the rectangle on each side.",
+      "adds": [
+        "body"
+      ],
+      "introduces": [
+        "body"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-heart-sweater-step-2.jpg",
+      "step_name": "Swing out the sleeves",
+      "visible_job": "Attach a slanting sleeve to each side seam.",
+      "instruction": "From the top left corner, slant down and out to the left. Stop above the hem, turn down and right across the wrist, then climb back to meet the side seam a little above halfway down. Reverse those angles for the right sleeve.",
+      "adds": [
+        "left sleeve",
+        "right sleeve"
+      ],
+      "introduces": [
+        "left sleeve",
+        "right sleeve"
+      ],
+      "requires_prior_elements": [
+        "body"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-heart-sweater-step-3.jpg",
+      "step_name": "Give it a heart",
+      "visible_job": "Set off the neck, cuffs and hem and center a large heart.",
+      "instruction": "Dip a U from the middle of the top edge. Draw a line across each sleeve parallel to the wrist and one just above the bottom edge. Between the U and the hem, draw a big heart with its notch and point lined up under the center of the neck.",
+      "adds": [
+        "neck",
+        "left cuff",
+        "right cuff",
+        "hem",
+        "heart"
+      ],
+      "introduces": [
+        "neck",
+        "left cuff",
+        "right cuff",
+        "hem",
+        "heart"
+      ],
+      "requires_prior_elements": [
+        "body",
+        "left sleeve",
+        "right sleeve"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/cartoon-heart-sweater-finished-v1.jpg",
+    "step_name": "Warm up the heart",
+    "visible_job": "Color the heart red against teal fabric with yellow trim.",
+    "instruction": "Fill the heart cherry red on a diagonal. Color the neck, cuffs and hem golden yellow. Run teal strokes along the sleeves, then angle them across the body, stopping at the black edge of the heart.",
+    "adds": [
+      "Color the heart red against teal fabric with yellow trim."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "body",
+      "left sleeve",
+      "right sleeve",
+      "neck",
+      "left cuff",
+      "right cuff",
+      "hem",
+      "heart"
+    ],
+    "allowed_changes": [
+      "Color the heart red against teal fabric with yellow trim."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.5,
+    "finished_art_score": 8.7,
+    "first_step_observation": "One softly squared rectangle stands in the center with more than half its width of white paper at either side for the sleeves.",
+    "draw_through_observation": "Each wrist turns back to the tall rectangle above halfway. The wedges under the sleeves make the angles easy to check. The neck and hem give the heart two clear limits.",
+    "finished_art_observation": "The red heart stands out against the streaks of teal. The repeated yellow at the wrists, neck and hem holds the silhouette together, with clear space beyond both cuffs.",
+    "contract_sha256": "dfe6beb13b8b6b0f2a90c55a10949f1331ae159051bd9fb7bf962ea408962dc5",
+    "asset_sha256": {
+      "assets/cartoon-heart-sweater-step-1.jpg": "4c1f763c072de2e5c1f92fa42623dfa4aba00588f609a0d44bc59fa015ff1e45",
+      "assets/cartoon-heart-sweater-step-2.jpg": "5a5ba961fed83ca91a2a12fe66a54a59598d32563914c23414b98dcae568025d",
+      "assets/cartoon-heart-sweater-step-3.jpg": "f65703aaddd8fbab1ecc2149166c564314e83a081af9f4e87a96666c5c67abb7",
+      "assets/cartoon-heart-sweater-finished-v1.jpg": "b2e04cce0e307dc219fa21d6c939f70345240b7ca099cc1c61b62ab16ca8c134"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "body",
+          "left sleeve",
+          "right sleeve"
+        ],
+        "observed_addition": "A long diagonal tube extends down and out from each upper corner.",
+        "instruction_match": "Both wrists turn above the lower edge. The inner diagonals return just above halfway, leaving both sides of the rectangle intact.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "body",
+          "left sleeve",
+          "right sleeve",
+          "neck",
+          "left cuff",
+          "right cuff",
+          "hem",
+          "heart"
+        ],
+        "observed_addition": "A dipped neck and three narrow bands surround a large heart.",
+        "instruction_match": "The U starts and ends on the top edge. Both cuff lines follow the slanted wrists, the hem runs level and the heart point aligns with the neck center.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "body",
+          "left sleeve",
+          "right sleeve",
+          "neck",
+          "left cuff",
+          "right cuff",
+          "hem",
+          "heart"
+        ],
+        "observed_addition": "Teal fills the sleeves and torso around a bright red heart and yellow trim.",
+        "instruction_match": "Diagonal red strokes stay inside the lobes. Teal follows the slope of each sleeve, leaving both cuffs, the neck and hem yellow with their original black boundaries.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
