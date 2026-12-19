@@ -1,0 +1,218 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-christmas-tree",
+  "finished": "assets/cartoon-christmas-tree-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A star with one high point and two feet fixes the center and width of the crown. Draw a short dip between each pair of points.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Felt-tip raster sheet in drafts/cartoon-christmas-tree/sheet.png. V1 in rejected-progressions shortened the top tier when adding the star. Anchor the star from the start. V2 had a shallower bottom tier before the trunk. V3 still compressed the early tiers. Extract the decorated outline as a master for direct removal edits. Pad each 627 px square to 711 px with 42 px side margins and 29 px above the V2 first cell, 55 px above the repaired second and V3 bottom cells to align star tips."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "crown",
+      "introduced_by_step": 1,
+      "description": "Sides run from star feet to bowed base"
+    },
+    {
+      "name": "middle tier",
+      "introduced_by_step": 2,
+      "description": "Wider flared skirt starting beneath the crown"
+    },
+    {
+      "name": "bottom tier",
+      "introduced_by_step": 2,
+      "description": "Widest skirt starts beneath the middle tier"
+    },
+    {
+      "name": "star",
+      "introduced_by_step": 1,
+      "description": "Five points with both feet seated on the crown"
+    },
+    {
+      "name": "trunk",
+      "introduced_by_step": 3,
+      "description": "Short box attached below the lowest edge"
+    },
+    {
+      "name": "middle ornament",
+      "introduced_by_step": 3,
+      "description": "Single circle in the middle tier"
+    },
+    {
+      "name": "left ornament",
+      "introduced_by_step": 3,
+      "description": "Circle on lower left"
+    },
+    {
+      "name": "right ornament",
+      "introduced_by_step": 3,
+      "description": "Circle on lower right"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-christmas-tree-step-1.jpg",
+      "step_name": "Start with the star",
+      "visible_job": "Set a star at the tip of the top tier.",
+      "instruction": "Near the top of the page draw a star about a quarter of the page wide. Start at the high point and zigzag out to the right arm, in at the waist and out to the right foot. Go up a notch between the feet and mirror the left side. From each foot slant down and out, then join the ends with a shallow curve.",
+      "adds": [
+        "crown",
+        "star"
+      ],
+      "introduces": [
+        "crown",
+        "star"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-christmas-tree-step-2.jpg",
+      "step_name": "Grow two more tiers",
+      "visible_job": "Step out twice under the triangle.",
+      "instruction": "Start just inside each end of the top tier’s base and slant down and out. Join the two new tips with a shallow curve. Repeat below that curve, making the bottom tier widest. Keep the middle of each tier under the star.",
+      "adds": [
+        "middle tier",
+        "bottom tier"
+      ],
+      "introduces": [
+        "middle tier",
+        "bottom tier"
+      ],
+      "requires_prior_elements": [
+        "crown",
+        "star"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-christmas-tree-step-3.jpg",
+      "step_name": "Trim the tree",
+      "visible_job": "Center a trunk and space three round baubles.",
+      "instruction": "Below the middle of the lowest tier draw a short box for the trunk. Draw one round ornament in the middle tier and two in the bottom tier, one on either side of center.",
+      "adds": [
+        "trunk",
+        "middle ornament",
+        "left ornament",
+        "right ornament"
+      ],
+      "introduces": [
+        "trunk",
+        "middle ornament",
+        "left ornament",
+        "right ornament"
+      ],
+      "requires_prior_elements": [
+        "crown",
+        "middle tier",
+        "bottom tier",
+        "star"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-christmas-tree-finished-v1.jpg",
+    "step_name": "Light up the branches",
+    "visible_job": "Fill the star yellow, ornaments red, tree green and trunk brown.",
+    "instruction": "Fill the star yellow and the three balls red. Pull brown strokes down the trunk. Sweep green diagonally across each tier, turning along the curved edges. Use the tip of the marker to close the gaps around the red circles.",
+    "adds": [
+      "Fill the star yellow, ornaments red, tree green and trunk brown."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "crown",
+      "middle tier",
+      "bottom tier",
+      "star",
+      "trunk",
+      "middle ornament",
+      "left ornament",
+      "right ornament"
+    ],
+    "allowed_changes": [
+      "Fill the star yellow, ornaments red, tree green and trunk brown."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.6,
+    "finished_art_score": 8.5,
+    "first_step_observation": "The two low star points touch the slanting sides. A reader can use the waist and the center notch to count out five points, then join the flared sides with one bow.",
+    "draw_through_observation": "Each pair of slants starts inside the previous corners. The stack stays centered under the notch, which also locates the single middle ornament and the trunk. No outline needs erasing.",
+    "finished_art_observation": "A broad yellow star balances the two low red circles. The dark rings and streaky diagonal greens stay separate at card size. The short trunk leaves paper below it.",
+    "contract_sha256": "2bd0c91c5c781ccc31c2d820d4975a55b577376ebead3862b7834f79d1976dc8",
+    "asset_sha256": {
+      "assets/cartoon-christmas-tree-step-1.jpg": "45f00a54d237a29be1cacc4d121daeab88a465aed2b3442e81b752b8400afd6d",
+      "assets/cartoon-christmas-tree-step-2.jpg": "f0a86726ff4991c023360e3f2f16b0e1189e439f16a2fa566321bd6f1ac3412a",
+      "assets/cartoon-christmas-tree-step-3.jpg": "d9a2d9eff110b0da186d1dec268907249e464753175de5f1bc6bd1296388eea7",
+      "assets/cartoon-christmas-tree-finished-v1.jpg": "4b0ac6191ad61fca0c9255e6b44c017014c0adf760b8e4ba87835101a526e18d"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "star",
+          "crown",
+          "middle tier",
+          "bottom tier"
+        ],
+        "observed_addition": "Two successively wider skirts descend from the short top tier with both earlier star feet visible.",
+        "instruction_match": "The inset starts leave a small shoulder under each corner. All three bows line up under the high point.",
+        "removed_guides": [],
+        "observed_guides": [],
+        "unexplained_removals": [],
+        "unexplained_moves": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "star",
+          "crown",
+          "middle tier",
+          "bottom tier",
+          "trunk",
+          "middle ornament",
+          "left ornament",
+          "right ornament"
+        ],
+        "observed_addition": "A box drops below the lowest arc. A single ring sits between the upper arcs and two sit apart across the bottom.",
+        "instruction_match": "All three rings clear the tier edges. The short trunk shares the lower curve and centers below the upper ball.",
+        "removed_guides": [],
+        "observed_guides": [],
+        "unexplained_removals": [],
+        "unexplained_moves": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "star",
+          "crown",
+          "middle tier",
+          "bottom tier",
+          "trunk",
+          "middle ornament",
+          "left ornament",
+          "right ornament"
+        ],
+        "observed_addition": "Yellow reaches five star tips and red fills the one upper and two lower circles. Diagonal green and vertical brown strokes fill the remaining shapes.",
+        "instruction_match": "The black rings keep red clear of green, both inner arcs survive, and the brown strokes stop at the box edge.",
+        "removed_guides": [],
+        "observed_guides": [],
+        "unexplained_removals": [],
+        "unexplained_moves": []
+      }
+    ]
+  },
+  "reject_if": [
+    "Tier edges disappear or move",
+    "Star cuts into the crown",
+    "Ornament count changes",
+    "New decoration in color"
+  ]
+}

@@ -1,3 +1,11 @@
+## 2026-12-19 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-19
+- Day 207 · cartoon-christmas-tree · scripts/build-tutorials.mjs and lesson-plans/cartoon-christmas-tree.json. Original checkout and pending draft preserved.
+- Reviewed all three saved transitions. Teaching 8.6/10. Each pair of slants starts inside the previous corners. The stack stays centered under the notch, which also locates the single middle ornament and the trunk. No outline needs erasing. Finish 8.5/10. A broad yellow star balances the two low red circles. The dark rings and streaky diagonal greens stay separate at card size. The short trunk leaves paper below it.
+- Layout 8.7/10 at 1440×1000 and 390×844. Three iterations retained privately for a shortened crown and changing tier depths. Reused the good star opening and bottom pair, then derived the empty tree directly from the decorated outline. All three balls stay distinct on mobile. The underline follows tree.
+- Schema v5 and readiness passed. Cove returned 404 for the lesson, so used localhost for home, library and tutorial. Trends returned 429. See automation memory for deployment verification.
+
 ## 2026-12-18 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-18
