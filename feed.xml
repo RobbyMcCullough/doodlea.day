@@ -6,7 +6,15 @@
     <atom:link href="https://doodlea.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily marker doodle lessons that build drawing confidence through small, playful art practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a hockey puck</title>
+      <link>https://doodlea.day/tutorials/cartoon-hockey-puck.html</link>
+      <guid isPermaLink="true">https://doodlea.day/tutorials/cartoon-hockey-puck.html</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a hockey puck with a lightning bolt. Give a flat oval depth with one curved edge and show speed with three quick marker strokes.</description>
+      <media:content url="https://doodlea.day/assets/cartoon-hockey-puck-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a Christmas tree</title>
       <link>https://doodlea.day/tutorials/cartoon-christmas-tree.html</link>

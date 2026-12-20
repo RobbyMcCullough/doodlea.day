@@ -1,0 +1,188 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-hockey-puck",
+  "finished": "assets/cartoon-hockey-puck-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One wide oval has no corners. Its left and right turns locate the sides and the blank strip on the left leaves room for movement.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells in drafts/cartoon-hockey-puck/sheet.png, read across then down. Square cells centered with white padding in padded.png. First sheet retained all contours."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "oval",
+      "introduced_by_step": 1,
+      "description": "Wide unbroken top ellipse slightly right of center"
+    },
+    {
+      "name": "rim",
+      "introduced_by_step": 2,
+      "description": "Two short drops at the ends joined by a downward arc matching the near edge"
+    },
+    {
+      "name": "bolt",
+      "introduced_by_step": 3,
+      "description": "Bolt with two notches sharing the far rim and pointing down left to the near rim"
+    },
+    {
+      "name": "upper streak",
+      "introduced_by_step": 3,
+      "description": "Top horizontal dash left of the puck"
+    },
+    {
+      "name": "middle streak",
+      "introduced_by_step": 3,
+      "description": "Middle speed stroke separated from the outer rim"
+    },
+    {
+      "name": "lower streak",
+      "introduced_by_step": 3,
+      "description": "Lowest dash alongside the left wall of the puck"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-hockey-puck-step-1.jpg",
+      "step_name": "Loop the top",
+      "visible_job": "Set a wide, flat oval right of center.",
+      "instruction": "A little above the middle of the page, draw a horizontal oval about two and a half times as wide as it is tall. Shift it to the right so you have a clear strip on the left for speed lines.",
+      "adds": [
+        "oval"
+      ],
+      "introduces": [
+        "oval"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-hockey-puck-step-2.jpg",
+      "step_name": "Drop the rim",
+      "visible_job": "Turn the oval into a shallow cylinder.",
+      "instruction": "From each end of the oval pull a short line straight down. Join the bottoms with a curve that follows the front half of the oval. Keep the band the same depth all the way across.",
+      "adds": [
+        "rim"
+      ],
+      "introduces": [
+        "rim"
+      ],
+      "requires_prior_elements": [
+        "oval"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-hockey-puck-step-3.jpg",
+      "step_name": "Send it flying",
+      "visible_job": "Put a lightning bolt inside the top and three quick lines behind it.",
+      "instruction": "Start halfway along the upper rim. Slant down left, step right and slant down left again to the near rim. From that point go up right, step left and climb to the upper rim, well right of your starting point. Flick three horizontal lines toward the left side of the puck, stopping just shy of the outline.",
+      "adds": [
+        "bolt",
+        "upper streak",
+        "middle streak",
+        "lower streak"
+      ],
+      "introduces": [
+        "bolt",
+        "upper streak",
+        "middle streak",
+        "lower streak"
+      ],
+      "requires_prior_elements": [
+        "oval",
+        "rim"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/cartoon-hockey-puck-finished-v1.jpg",
+    "step_name": "Make the bolt flash",
+    "visible_job": "Set a yellow bolt against blue and deep navy.",
+    "instruction": "Fill the bolt yellow, working into the points with the tip. Sweep bright blue across the oval around it. Sweep navy along the side band, stopping at the bottom curve.",
+    "adds": [
+      "Set a yellow bolt against blue and deep navy."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "oval",
+      "rim",
+      "bolt",
+      "upper streak",
+      "middle streak",
+      "lower streak"
+    ],
+    "allowed_changes": [
+      "Set a yellow bolt against blue and deep navy."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.7,
+    "finished_art_score": 8.6,
+    "first_step_observation": "One empty black oval spans about two and a half times its height. The left margin is several times wider than the right, enough for trailing marks.",
+    "draw_through_observation": "The two turns of the oval locate the drops. Its near curve sets the bottom arc and catches the lightning point, while the far edge closes the broad end. All three dashes clear the side.",
+    "finished_art_observation": "Diagonal electric blue strokes meet a lemon zigzag with two sharp notches. Navy strokes curve around the side, leaving the thick black edges clear. Three separate dashes make the direction readable at small size.",
+    "contract_sha256": "339176b6c0f48526a58dd493e9be6510cedd7f5a5cfb2e8bdefb469d409f6002",
+    "asset_sha256": {
+      "assets/cartoon-hockey-puck-step-1.jpg": "f0ef60c6ab0b8055c460010f2906c5ef5d726cab00105ed85c069c682f67b0a8",
+      "assets/cartoon-hockey-puck-step-2.jpg": "debd58315534b4bd47e521000e5c57a10733499eb0e262795de85fc269027f01",
+      "assets/cartoon-hockey-puck-step-3.jpg": "5fa4808891c141cd181366bf110747cdf069b1d33434fe7a89292e594d1dce5f",
+      "assets/cartoon-hockey-puck-finished-v1.jpg": "7a211e58310be1a63a5d0c347586a2320b727bd6a1f033a70f9599f687978466"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "oval",
+          "rim"
+        ],
+        "observed_addition": "Two short drops and a low arc turn the oval into a solid disk.",
+        "instruction_match": "Both drops start at the widest turns. The low arc follows the near edge and the entire oval is still visible.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "oval",
+          "rim",
+          "bolt",
+          "upper streak",
+          "middle streak",
+          "lower streak"
+        ],
+        "observed_addition": "An angular bolt crosses the top and three black dashes fill the left margin.",
+        "instruction_match": "The first zigzag starts at the far midpoint and meets the near edge left of center. The second returns farther right. Three clear gaps separate the strokes from the puck.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "oval",
+          "rim",
+          "bolt",
+          "upper streak",
+          "middle streak",
+          "lower streak"
+        ],
+        "observed_addition": "Yellow fills both notches of the lightning shape against blue, with a navy band below.",
+        "instruction_match": "The yellow ends at the near rim and the blue strokes stop at both zigzag edges. Navy tracks the low arc, leaving all three speed strokes and their gaps untouched.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

@@ -1,3 +1,11 @@
+## 2026-12-20 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-20
+- Day 208 · cartoon-hockey-puck · scripts/build-tutorials.mjs and lesson-plans/cartoon-hockey-puck.json. First raster sheet passed. Original checkout and pending work preserved.
+- Reviewed three saved transitions. Teaching 8.7/10. The two turns of the oval locate the drops. Its near curve sets the bottom arc and catches the lightning point, while the far edge closes the broad end. All three dashes clear the side. Finish 8.6/10. Diagonal electric blue strokes meet a lemon zigzag with two sharp notches. Navy strokes curve around the side, leaving the thick black edges clear. Three separate dashes make the direction readable at small size.
+- Layout at 1440×1000 and 390×844 scored 8.8/10. The underline sits under puck. The yellow zigzag reads at card size, and the three streaks clear the left edge on mobile.
+- Schema v5, readiness and local home, library and tutorial checks passed. Trends returned 429 and Cove returned 404 for the lesson. Used the isolated localhost preview. See the run log for deployment verification.
+
 ## 2026-12-19 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-19
