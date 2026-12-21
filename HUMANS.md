@@ -1,3 +1,11 @@
+## 2026-12-21 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-21
+- Day 209 · cartoon-candle · scripts/build-tutorials.mjs and lesson-plans/cartoon-candle.json. First raster sheet approved with square padding. Preserved owner changes and pending work in the primary folder.
+- Reviewed all three saved transitions. Teaching 9.0/10. The little shelves outside both drops locate the sides without crossing any wax. The nested drops share a starting point on the wick, making the narrower flame easy to fit. Finish 8.5/10. Slanting turquoise marker bands show through the pillar. The mint drips stand apart from the blue and the yellow center reads clearly inside a wedge of orange even at thumbnail size.
+- Home, library and tutorial layout at 1440×1000 and 390×844 scored 8.8/10. The underline follows candle on both screens. The two drips and nested flame stay distinct on the library card and in the four steps.
+- Schema v5 and readiness passed. Trends returned 429. Both Cove libraries were stale and new pages returned 404, so QA used isolated localhost previews. See the December 21 automation log for deployment and recovery checks.
+
 ## 2026-12-20 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-20

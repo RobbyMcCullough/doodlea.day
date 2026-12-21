@@ -1,0 +1,228 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-candle",
+  "finished": "assets/cartoon-candle-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A low wavy lid closes with two easy U turns. Their different lengths let a beginner work without measuring.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells read across then down in drafts/cartoon-candle/sheet.png. Square white margins in padded.png. Top row padded 53 pixels lower to align cap and base across rows."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "wax cap",
+      "introduced_by_step": 1,
+      "description": "Wavy strip across the top of the candle"
+    },
+    {
+      "name": "left drip",
+      "introduced_by_step": 1,
+      "description": "Long round tongue of wax on the left"
+    },
+    {
+      "name": "right drip",
+      "introduced_by_step": 1,
+      "description": "Short round tongue of wax on the right"
+    },
+    {
+      "name": "left side",
+      "introduced_by_step": 2,
+      "description": "Left wall drops from under the wax"
+    },
+    {
+      "name": "right side",
+      "introduced_by_step": 2,
+      "description": "Right wall runs parallel to the left"
+    },
+    {
+      "name": "base",
+      "introduced_by_step": 2,
+      "description": "Shallow bow connecting both bottom ends"
+    },
+    {
+      "name": "wick",
+      "introduced_by_step": 3,
+      "description": "Short link from cap to flame"
+    },
+    {
+      "name": "flame",
+      "introduced_by_step": 3,
+      "description": "Large pointed drop seated on the wick"
+    },
+    {
+      "name": "core",
+      "introduced_by_step": 3,
+      "description": "Smaller drop inside the flame"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "step_name": "Let the wax drip",
+      "visible_job": "Hang two uneven drops from a wavy cap.",
+      "instruction": "A little above the middle of the page, draw a wide, gently wavy line. Round the right end down and come back left with a short U and then a longer U. Curve up to close the left end.",
+      "adds": [
+        "wax cap",
+        "left drip",
+        "right drip"
+      ],
+      "introduces": [
+        "wax cap",
+        "left drip",
+        "right drip"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/cartoon-candle-step-1.jpg"
+    },
+    {
+      "step": 2,
+      "step_name": "Tuck in the pillar",
+      "visible_job": "Fit the candle sides behind the wax.",
+      "instruction": "Start just inside each outer edge of the wax and pull a line straight down. Stop both lines at the same height. Join them with a shallow curve that dips in the middle.",
+      "adds": [
+        "left side",
+        "right side",
+        "base"
+      ],
+      "introduces": [
+        "left side",
+        "right side",
+        "base"
+      ],
+      "requires_prior_elements": [
+        "wax cap",
+        "left drip",
+        "right drip"
+      ],
+      "asset": "assets/cartoon-candle-step-2.jpg"
+    },
+    {
+      "step": 3,
+      "step_name": "Light the wick",
+      "visible_job": "Join a pair of nested flame shapes to the wick.",
+      "instruction": "Pull a short black wick up from the middle of the wax. From its tip, swing out to the left, climb to a point leaning right and curve back down to the wick. Start at the same spot for a smaller drop inside.",
+      "adds": [
+        "wick",
+        "flame",
+        "core"
+      ],
+      "introduces": [
+        "wick",
+        "flame",
+        "core"
+      ],
+      "requires_prior_elements": [
+        "wax cap",
+        "left drip",
+        "right drip",
+        "left side",
+        "right side",
+        "base"
+      ],
+      "asset": "assets/cartoon-candle-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "step_name": "Give the flame a glow",
+    "visible_job": "Pair a hot orange and yellow flame with cool wax.",
+    "instruction": "Fill the little drop yellow and wrap orange around it. Sweep mint across the cap and into both drips. Work up and to the right in broad turquoise strokes until the pillar is full.",
+    "adds": [
+      "Pair a hot orange and yellow flame with cool wax."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "wax cap",
+      "left drip",
+      "right drip",
+      "left side",
+      "right side",
+      "base",
+      "wick",
+      "flame",
+      "core"
+    ],
+    "asset": "assets/cartoon-candle-finished-v1.jpg",
+    "allowed_changes": [
+      "Pair a hot orange and yellow flame with cool wax."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 9.0,
+    "finished_art_score": 8.5,
+    "first_step_observation": "One continuous chunky contour starts with a low wave. A short U on the right and a deep U on the left leave a generous flat bridge between them.",
+    "draw_through_observation": "The little shelves outside both drops locate the sides without crossing any wax. The nested drops share a starting point on the wick, making the narrower flame easy to fit.",
+    "finished_art_observation": "Slanting turquoise marker bands show through the pillar. The mint drips stand apart from the blue and the yellow center reads clearly inside a wedge of orange even at thumbnail size.",
+    "contract_sha256": "3e7ef19703065bad3bfb5de960e0eba89890054c0d30709f8588305872daa93a",
+    "asset_sha256": {
+      "assets/cartoon-candle-step-1.jpg": "0d9ed0a27a70a2e97600e81c22d55d4eb47678fcd340a774d9570612916cd375",
+      "assets/cartoon-candle-step-2.jpg": "e872a661ff7efd25ee5943bf653478655499897a735596576b87e43ec4809e13",
+      "assets/cartoon-candle-step-3.jpg": "2a74f80d699d39e4ca6b42453d6d2a083694963070b12f68b7c488a8f3cc18ff",
+      "assets/cartoon-candle-finished-v1.jpg": "58c1f6c329df7e1cf763323d1620bbdcc10959e55aef16d23bef82a5369137ff"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "wax cap",
+          "left drip",
+          "right drip",
+          "left side",
+          "right side",
+          "base"
+        ],
+        "observed_addition": "Two straight sides and a low curved base turn the cap into a squat pillar.",
+        "instruction_match": "Both sides start just under the outer lobes. The longer drip stays on the left and there is daylight between both drip ends and the bottom bow.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "wax cap",
+          "left drip",
+          "right drip",
+          "left side",
+          "right side",
+          "base",
+          "wick",
+          "flame",
+          "core"
+        ],
+        "observed_addition": "A short central wick connects the wavy top to a large right leaning flame with a smaller drop inside.",
+        "instruction_match": "Both curves return to the wick. Their tips lean the same way and leave a broad white channel. The base still bows under the two unequal drips.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "wax cap",
+          "left drip",
+          "right drip",
+          "left side",
+          "right side",
+          "base",
+          "wick",
+          "flame",
+          "core"
+        ],
+        "observed_addition": "Yellow and orange separate the two flame shapes while mint and turquoise divide the cap and pillar.",
+        "instruction_match": "The diagonal strokes reach both walls and stop at the bowed base. Both green tongues keep their rounded ends and the black wick is visible between wax and flame.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
