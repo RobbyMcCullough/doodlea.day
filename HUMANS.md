@@ -1,3 +1,11 @@
+## 2026-12-22 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-22
+- Day 210 · cartoon-christmas-stocking · scripts/build-tutorials.mjs and lesson-plans/cartoon-christmas-stocking.json. Rejected the original sheet for a missing inner arch on the loop. Repaired the sheet, padded the cells and aligned the cuff before review.
+- Reviewed all three saved transitions. Teaching 8.8/10. The cuff gives the two sides matching insets. The toe projects about a third of a cuff width past the ankle. The two separate arches show exactly where the turquoise goes. Finish 8.6/10. The yellow star clears the white cuff by a thin red gap. Diagonal marker streaks show through the red leg, with stronger vertical strokes in the two turquoise patches.
+- Schema v5 and readiness passed. Cove served older files. Local home, library and tutorial reviewed at 1440×1000 and 390×844. Layout 8.6/10. The two lines keep Christmas together and underline stocking. The star and loop read clearly even in the library.
+- Owner edits and pending drafts preserved in the primary checkout. See the daily automation log for deployment and production checks.
+
 ## 2026-12-21 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-21

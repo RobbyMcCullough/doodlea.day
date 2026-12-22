@@ -1,0 +1,222 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-christmas-stocking",
+  "finished": "assets/cartoon-christmas-stocking-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A low rectangle with soft turns is a single stroke with four corners. Its bottom edge sets both ends of the stocking.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative raster panels read across then down in drafts/cartoon-christmas-stocking/sheet.png. First sheet rejected because the loop had no inside edge until coloring. The repair has both edges. Padded square crops offset the top row down 26 pixels to align the cuff."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "cuff",
+      "description": "Rounded horizontal band above the leg",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "heel",
+      "description": "Rounded left turn into the sole",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "toe",
+      "description": "Broad toe projecting to the right",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "ankle",
+      "description": "Inward turn above the foot leading up to the cuff",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "heel seam",
+      "description": "One rounded divider at the heel",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "toe seam",
+      "description": "One curved divider inside the toe",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "star",
+      "description": "Five points centered on the leg",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "loop",
+      "description": "Outer arch rising from the top left of the cuff",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "inner arch",
+      "description": "Smaller arch leaving a narrow strip inside the loop",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "step_name": "Round the cuff",
+      "visible_job": "Set a wide cuff above the left half of the foot.",
+      "instruction": "Near the top of the page, a little left of center, draw a rectangle about three times as wide as it is tall. Round each corner as you turn.",
+      "adds": [
+        "cuff"
+      ],
+      "introduces": [
+        "cuff"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/cartoon-christmas-stocking-step-1.jpg"
+    },
+    {
+      "step": 2,
+      "step_name": "Swing around the toe",
+      "visible_job": "Join the underside of the cuff with one sweeping sock outline.",
+      "instruction": "Start just inside the left end of the cuff. Pull down about two cuff heights and round the heel. Sweep right along the sole, curl up around the toe and turn back to the ankle. Go up to meet the cuff just inside its right end.",
+      "adds": [
+        "heel",
+        "toe",
+        "ankle"
+      ],
+      "introduces": [
+        "heel",
+        "toe",
+        "ankle"
+      ],
+      "requires_prior_elements": [
+        "cuff"
+      ],
+      "asset": "assets/cartoon-christmas-stocking-step-2.jpg"
+    },
+    {
+      "step": 3,
+      "step_name": "Patch the stocking",
+      "visible_job": "Set off both ends of the foot and add a star and hanger.",
+      "instruction": "Bow a line from the heel to the sole. Curve from the top of the toe down to the sole for the other patch. Center a five-point star on the leg, just below the cuff. On the top left of the cuff, nest two arches leaning left to make a loop.",
+      "adds": [
+        "heel seam",
+        "toe seam",
+        "star",
+        "loop",
+        "inner arch"
+      ],
+      "introduces": [
+        "heel seam",
+        "toe seam",
+        "star",
+        "loop",
+        "inner arch"
+      ],
+      "requires_prior_elements": [
+        "cuff",
+        "heel",
+        "toe",
+        "ankle"
+      ],
+      "asset": "assets/cartoon-christmas-stocking-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "step_name": "Leave a snowy cuff",
+    "visible_job": "Fill the patches and loop with turquoise, the star with gold and the stocking with red.",
+    "instruction": "Color the strip between the arches and both foot patches turquoise. Fill the star yellow. Trace around its points in red, then work across the leg and foot with short slanting red strokes. Keep the cuff white.",
+    "adds": [
+      "Fill the patches and loop with turquoise, the star with gold and the stocking with red."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "cuff",
+      "heel",
+      "toe",
+      "ankle",
+      "heel seam",
+      "toe seam",
+      "star",
+      "loop",
+      "inner arch"
+    ],
+    "asset": "assets/cartoon-christmas-stocking-finished-v1.jpg",
+    "allowed_changes": [
+      "Fill the patches and loop with turquoise, the star with gold and the stocking with red."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.8,
+    "finished_art_score": 8.6,
+    "first_step_observation": "One band sits high and slightly left. It is a little over three times as wide as it is tall, with a full band height open above for the loop.",
+    "draw_through_observation": "The cuff gives the two sides matching insets. The toe projects about a third of a cuff width past the ankle. The two separate arches show exactly where the turquoise goes.",
+    "finished_art_observation": "The yellow star clears the white cuff by a thin red gap. Diagonal marker streaks show through the red leg, with stronger vertical strokes in the two turquoise patches.",
+    "contract_sha256": "9afcd04a313dc1fe6f2aace9c6dc4a02556afb8f8ea9538b719df5977f69c863",
+    "asset_sha256": {
+      "assets/cartoon-christmas-stocking-step-1.jpg": "562e78dbec579b3a464ca8ad2a75450bdd2025e52d8e102b327340eab044a799",
+      "assets/cartoon-christmas-stocking-step-2.jpg": "a216ce37e441bd7b571486d32528980d4f6c03da862e871d3b4d01e6134b7425",
+      "assets/cartoon-christmas-stocking-step-3.jpg": "9a081a4f1d1d70c878157fa3489f402e59e92e7d90b1e1b9abacf6e56f7344c5",
+      "assets/cartoon-christmas-stocking-finished-v1.jpg": "79edeab82643ab4254dedbd21725889cee15622aff442dcd52a6f02eb8d28416"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "cuff",
+          "heel",
+          "toe",
+          "ankle"
+        ],
+        "observed_addition": "A single deep curve sweeps around a low left heel and a broad right toe, then turns sharply into the ankle.",
+        "instruction_match": "Both joins fall just inside the rounded corners of the white cuff. The heel starts turning after roughly two cuff heights.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "cuff",
+          "heel",
+          "toe",
+          "ankle",
+          "heel seam",
+          "toe seam",
+          "star",
+          "loop",
+          "inner arch"
+        ],
+        "observed_addition": "Two curved seams reach the sole, a five-point star sits above the heel and a double arch rises at the left.",
+        "instruction_match": "Both arches meet the cuff at the left. A thin gap separates the top star point from the band. The toe still projects to the right of the ankle.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "cuff",
+          "heel",
+          "toe",
+          "ankle",
+          "heel seam",
+          "toe seam",
+          "star",
+          "loop",
+          "inner arch"
+        ],
+        "observed_addition": "Turquoise follows the narrow loop and fills both end patches. The yellow star stands out on the red sock.",
+        "instruction_match": "Red strokes angle across the leg up to the five points and both seams. White paper stays inside the arch and across the cuff. No edge is added in color.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
