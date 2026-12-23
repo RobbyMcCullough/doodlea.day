@@ -1,3 +1,11 @@
+## 2026-12-23 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-23
+- Day 211 · cartoon-jingle-bell · scripts/build-tutorials.mjs and lesson-plans/cartoon-jingle-bell.json. First sheet approved. The instructions place the sound hole just below the band.
+- Reviewed all three saved transitions. Teaching 8.9/10. Starting with the band leaves all four arc endpoints easy to find. The white gap above the hole keeps it distinct from the band and the short slit meets the bottom directly. Finish 8.5/10. The red band curves across streaky yellow ink. A white glint high on the left balances the orange crescent below the right end of the band. The hanging hole stays open.
+- Schema v5, ledger and readiness passed. Cove served an older library and returned 404 for the new lesson. Checked localhost home, library, card link and tutorial at 1440×1000 and 390×844. Layout 8.8/10. Bell is underlined on one line at both sizes. Both arches and the slot stay distinct in the library.
+- Current date only. Private sheets and prompts remain in drafts/cartoon-jingle-bell. For deployment proof see the December 23 automation log and the main workflow for this lesson.
+
 ## 2026-12-22 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-22
