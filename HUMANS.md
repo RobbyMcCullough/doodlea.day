@@ -1,3 +1,11 @@
+## 2026-12-24 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-24
+- Day 212 · cartoon-gingerbread-man · scripts/build-tutorials.mjs and lesson-plans/cartoon-gingerbread-man.json. Rejected the closed chin and the late icing edges. The repaired art starts with a neck gap and outlines four icing bands before coloring.
+- Reviewed all three saved transitions. Teaching 8.6/10. The small inward turns at the neck lead straight into the arms. A half head of space below the waist keeps the lower candy clear of the gap between the legs. The icing is already outlined on both sides before the fill. Finish 8.7/10. The broad diagonal golden strokes leave clean white waves on the four tips. Two squeezed eyes and the big flat-topped laugh read even from a distance.
+- Schema v5, hashes, ledger and readiness passed. Cove served a stale library and a 404 for the tutorial. Checked localhost home, library, card click and tutorial at 1440×1000 and 390×844. Layout 8.6/10. The full subject fits one line with “man” underlined. Both buttons and the icing remain distinct at mobile width.
+- December 24 only. Private sheets and prompts in drafts/cartoon-gingerbread-man. See the December 24 automation log for deployment and IndexNow results. Primary checkout and pending owner work preserved.
+
 ## 2026-12-23 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-23

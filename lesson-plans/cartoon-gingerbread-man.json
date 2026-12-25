@@ -1,0 +1,262 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-gingerbread-man",
+  "finished": "assets/cartoon-gingerbread-man-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "An open arc high on the page gives the width of the head and two endpoints to start the shoulders. All the space below stays empty.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Handmade media on a generated 2 by 2 raster sheet. Private original in drafts/cartoon-gingerbread-man/sheet.png. No overlap erasures. Rejected 01 for lost chin and late icing edges. Repaired by opening the head and doubling each icing line before color."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "head",
+      "description": "Round head with a neck opening between seven and five.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "left arm",
+      "description": "Rounded left arm joins lower left head to waist.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left leg",
+      "description": "Left foot returns to the central gap.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right leg",
+      "description": "Rounded right foot reaches up to waist.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right arm",
+      "description": "Right arm connects waist to lower right head.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left eye",
+      "description": "Left upward arch on face.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right eye",
+      "description": "Right upward arch on face.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "laugh",
+      "description": "Solid open black grin under the eyes.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "top button",
+      "description": "Open circle below the neck.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "bottom button",
+      "description": "Second circle above leg gap.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "left wrist",
+      "description": "Paired waves across left arm.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right wrist",
+      "description": "Paired waves across right arm.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "left ankle",
+      "description": "Paired waves across left leg.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right ankle",
+      "description": "Paired waves across right leg.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Leave a gap for the neck",
+      "instruction": "Near the top center of your page, draw most of a circle a little over a third of the page wide. Start just past seven on a clock, travel up and over the top and stop at five. Keep the bottom open for the body.",
+      "visible_job": "Outline a round head in the upper third.",
+      "adds": [
+        "head"
+      ],
+      "introduces": [
+        "head"
+      ],
+      "step": 1,
+      "asset": "assets/cartoon-gingerbread-man-step-1.jpg"
+    },
+    {
+      "step_name": "Cut out the cookie",
+      "instruction": "Extend each end a touch inward for the neck. From the left side, reach left about three quarters of a head width, round the hand and return to the waist. Swing down and out for a short leg, round the foot and come up to the middle, about half a head below the waist. Follow the same path in reverse on the right, ending at the head.",
+      "visible_job": "Draw a single scalloped body edge between the lower sides of the head.",
+      "adds": [
+        "left arm",
+        "left leg",
+        "right leg",
+        "right arm"
+      ],
+      "introduces": [
+        "left arm",
+        "left leg",
+        "right leg",
+        "right arm"
+      ],
+      "step": 2,
+      "asset": "assets/cartoon-gingerbread-man-step-2.jpg"
+    },
+    {
+      "step_name": "Give him a laugh",
+      "instruction": "Draw two little upside-down U shapes across the face for squeezed-shut eyes. Beneath them draw a wide black mouth with a flat top and a curved bottom. Stack two open circles down the chest. Draw two wavy lines side by side across each wrist and ankle.",
+      "visible_job": "Set closed eyes and an open laugh above two buttons and four icing bands.",
+      "adds": [
+        "left eye",
+        "right eye",
+        "laugh",
+        "top button",
+        "bottom button",
+        "left wrist",
+        "right wrist",
+        "left ankle",
+        "right ankle"
+      ],
+      "introduces": [
+        "left eye",
+        "right eye",
+        "laugh",
+        "top button",
+        "bottom button",
+        "left wrist",
+        "right wrist",
+        "left ankle",
+        "right ankle"
+      ],
+      "step": 3,
+      "asset": "assets/cartoon-gingerbread-man-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step_name": "Bake him golden",
+    "instruction": "Color the top button red and the bottom one green. Sweep warm brown marker across the head and body in diagonal strokes. Leave the space between each pair of waves white, then color the hands and feet brown.",
+    "visible_job": "Fill the cookie brown with red and green buttons and white icing at the waves.",
+    "adds": [
+      "Fill the cookie brown with red and green buttons and white icing at the waves."
+    ],
+    "introduces": [],
+    "asset": "assets/cartoon-gingerbread-man-finished-v1.jpg",
+    "requires_prior_elements": [
+      "head",
+      "left arm",
+      "left leg",
+      "right leg",
+      "right arm",
+      "left eye",
+      "right eye",
+      "laugh",
+      "top button",
+      "bottom button",
+      "left wrist",
+      "right wrist",
+      "left ankle",
+      "right ankle"
+    ],
+    "allowed_changes": [
+      "Fill the cookie brown with red and green buttons and white icing at the waves."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.6,
+    "finished_art_score": 8.7,
+    "first_step_observation": "The black arc sits high on the page. Both ends are level and the gap below is wide enough to lead directly into shoulders.",
+    "draw_through_observation": "The small inward turns at the neck lead straight into the arms. A half head of space below the waist keeps the lower candy clear of the gap between the legs. The icing is already outlined on both sides before the fill.",
+    "finished_art_observation": "The broad diagonal golden strokes leave clean white waves on the four tips. Two squeezed eyes and the big flat-topped laugh read even from a distance.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "head",
+          "left arm",
+          "right arm",
+          "left leg",
+          "right leg"
+        ],
+        "observed_addition": "The open arc extends into two short neck turns, two round hands and two broad feet with a high central gap.",
+        "instruction_match": "The ends turn inward a little before the arms spread out. Reversing the left outline on the right brings the stroke back to the opening without erasing a chin.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "head",
+          "left arm",
+          "right arm",
+          "left leg",
+          "right leg",
+          "left eye",
+          "right eye",
+          "laugh",
+          "top button",
+          "bottom button",
+          "left wrist",
+          "right wrist",
+          "left ankle",
+          "right ankle"
+        ],
+        "observed_addition": "A solid semicircular laugh sits below two arch eyes. Two empty buttons stack between four pairs of wavy icing lines.",
+        "instruction_match": "The arch tips face down. Each wave starts and ends on the existing outline, with room beyond the band for a brown hand or foot.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "head",
+          "left arm",
+          "right arm",
+          "left leg",
+          "right leg",
+          "left eye",
+          "right eye",
+          "laugh",
+          "top button",
+          "bottom button",
+          "left wrist",
+          "right wrist",
+          "left ankle",
+          "right ankle"
+        ],
+        "observed_addition": "Diagonal warm brown strokes surround a red upper candy and a green lower candy. All four icing strips remain white.",
+        "instruction_match": "The color stops at each paired wave and resumes on the outer tip. The eyes and the flat top of the mouth stay black against the warm fill.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "contract_sha256": "c3acccb7dd84bc654899ac0f58968f50788d58d74bbd1766ba02fa996b0bc4c8",
+    "asset_sha256": {
+      "assets/cartoon-gingerbread-man-step-1.jpg": "010c6c842d13fb1a0fbd09c7d1747faf5d5caf9e51907efbd61efd940f92389e",
+      "assets/cartoon-gingerbread-man-step-2.jpg": "d75f384258addfa65118299d760070fa66375b472c5044e20ea81e3a9fb1a23e",
+      "assets/cartoon-gingerbread-man-step-3.jpg": "344f296978848ab3729354e74abd726a7c66eaea5a83fb0dae7177f35396f91e",
+      "assets/cartoon-gingerbread-man-finished-v1.jpg": "68efec3a615ea48ac83e7ade48a65490e708cbe52299c6fbd2d4c42a0b4e4546"
+    }
+  }
+}
