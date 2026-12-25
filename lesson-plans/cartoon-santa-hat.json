@@ -1,0 +1,192 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-santa-hat",
+  "finished": "assets/cartoon-santa-hat-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A single low band with two rounded ends fixes the width and leaves a clear strip of space on the right for the droop.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on a single sheet in drafts/cartoon-santa-hat/sheet.png. The original sheet left red ink in the negative space beneath the tip. Repaired that fill and padded all four cells equally by 64 pixels before cropping. Original in rejected-progressions/."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "brim",
+      "introduced_by_step": 1,
+      "description": "A wide fluffy band with rounded ends below center."
+    },
+    {
+      "name": "outer sweep",
+      "introduced_by_step": 2,
+      "description": "The long arch rising from the left brim."
+    },
+    {
+      "name": "right side",
+      "introduced_by_step": 2,
+      "description": "Short upright curve from the right brim to the fold."
+    },
+    {
+      "name": "fold",
+      "introduced_by_step": 2,
+      "description": "Diagonal stroke crossing the top of the right side to form the open tip."
+    },
+    {
+      "name": "pom-pom",
+      "introduced_by_step": 3,
+      "description": "A single round puff joined to both ends of the drooping tip."
+    },
+    {
+      "name": "crease",
+      "introduced_by_step": 3,
+      "description": "A short hook extending the upper end of the fold."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "step_name": "Draw the fluffy brim",
+      "instruction": "In the lower half of the page, draw a wide band a little left of center, about four times as wide as it is tall. Bow the top up slightly, round the ends and follow the curve back along the bottom. Make the whole outline out of soft bumps.",
+      "visible_job": "Establish one broad scalloped hatband.",
+      "asset": "assets/cartoon-santa-hat-step-1.jpg",
+      "requires_prior_elements": [],
+      "introduces": [
+        "brim"
+      ],
+      "adds": [
+        "brim"
+      ]
+    },
+    {
+      "step": 2,
+      "step_name": "Bend the hat to the right",
+      "instruction": "From just inside the left end of the brim, sweep up, round the top and bend down beyond the right end. From the right side of the brim, curve up about one brim height. From just above and left of that spot, pull a stroke through it and down toward the first line. Keep the two tips a marker width apart.",
+      "visible_job": "Arch the crown to the right and start the fold with an open tip.",
+      "asset": "assets/cartoon-santa-hat-step-2.jpg",
+      "requires_prior_elements": [
+        "brim"
+      ],
+      "introduces": [
+        "outer sweep",
+        "right side",
+        "fold"
+      ],
+      "adds": [
+        "outer sweep",
+        "right side",
+        "fold"
+      ]
+    },
+    {
+      "step": 3,
+      "step_name": "Round out the pom-pom",
+      "instruction": "Loop a bumpy circle below the two free ends so the puff touches both. Make it about as tall as the brim is thick. Back inside the hat, extend the upper end of the fold a little to the left in a curved hook.",
+      "visible_job": "Join both tip ends with a scalloped puff and mark the fold.",
+      "asset": "assets/cartoon-santa-hat-step-3.jpg",
+      "requires_prior_elements": [
+        "brim",
+        "outer sweep",
+        "right side",
+        "fold"
+      ],
+      "introduces": [
+        "pom-pom",
+        "crease"
+      ],
+      "adds": [
+        "pom-pom",
+        "crease"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "step_name": "Keep the fur white",
+    "instruction": "Sweep scarlet marker up from the brim and around the bend. Add crimson on the left side of the fold, keeping the gap beneath the dangling tip white. Brush pale blue along the lower bumps of the brim and pom-pom. Save the white paper above for the fluff.",
+    "visible_job": "Fill the cloth with scarlet and cool the underside of the fur.",
+    "asset": "assets/cartoon-santa-hat-finished-v1.jpg",
+    "requires_prior_elements": [
+      "brim",
+      "outer sweep",
+      "right side",
+      "fold",
+      "pom-pom",
+      "crease"
+    ],
+    "introduces": [],
+    "adds": [
+      "Fill the cloth with scarlet and cool the underside of the fur."
+    ],
+    "allowed_changes": [
+      "Fill the cloth with scarlet and cool the underside of the fur."
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.9,
+    "finished_art_score": 8.5,
+    "first_step_observation": "The low closed outline bows up at the center. Its length is roughly four central band depths and the open right margin has room for a puff.",
+    "draw_through_observation": "The short upright and diagonal meet in a clear fork. The open ends locate the top of the pom-pom and the short turn into the hat finishes the crease without erasing any ink.",
+    "finished_art_observation": "The scarlet strokes carry the eye around the bend. A strip of crimson makes the fold read against the white opening, and a thin line of daylight separates the two scalloped shapes.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "brim",
+          "outer sweep",
+          "right side",
+          "fold"
+        ],
+        "observed_addition": "A long arch and a short upright meet the top bumps of the brim. The slanted fold crosses the upright and drops toward the arch tip.",
+        "instruction_match": "Both lines stop above the right end of the band, with a clear marker-width gap. The inside stroke projects up and left from the junction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "brim",
+          "outer sweep",
+          "right side",
+          "fold",
+          "pom-pom",
+          "crease"
+        ],
+        "observed_addition": "A scalloped ball hangs from both tips. The short diagonal continues left into a hook.",
+        "instruction_match": "The puff fits in the space beside the band and its upper bumps touch both ends. The little hook extends the existing line inside the crown.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "brim",
+          "outer sweep",
+          "right side",
+          "fold",
+          "pom-pom",
+          "crease"
+        ],
+        "observed_addition": "Scarlet sweeps across the crown with a dark strip beside the turn. Pale blue follows both lower scalloped edges.",
+        "instruction_match": "The red stops at the black diagonal and the upright, keeping the opening white. The blue follows the lower bumps without closing the gap between the two fur shapes.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "status": "approved",
+    "contract_sha256": "e0405891f088c7ac6a0f3ae0690ecd4a666a8b4aed0fecc4a48bc58d934487dc",
+    "asset_sha256": {
+      "assets/cartoon-santa-hat-step-1.jpg": "db7f3f095a860735ce606a7a305557b75e6f0de5a85bfe36eba8f5189e19675e",
+      "assets/cartoon-santa-hat-step-2.jpg": "b1292cb1c889b7d939245090fee22228741995b74a2f0244c61af4a601dc09bc",
+      "assets/cartoon-santa-hat-step-3.jpg": "b45a5736def8dc8e6ca7d9695fdfc4c28b434541374d97cb814a72581ef2400a",
+      "assets/cartoon-santa-hat-finished-v1.jpg": "ae2025e7f39901530e4a6294fab173a76aa9b889512bffdf2a449fce23e6253c"
+    }
+  }
+}

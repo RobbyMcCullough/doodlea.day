@@ -1,3 +1,11 @@
+## 2026-12-25 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-25
+- Day 213 · cartoon-santa-hat · scripts/build-tutorials.mjs and lesson-plans/cartoon-santa-hat.json. Four cumulative panels on a single sheet in drafts/cartoon-santa-hat/sheet.png. The original sheet left red ink in the negative space beneath the tip. Repaired that fill and padded all four cells equally by 64 pixels before cropping. Original in rejected-progressions/.
+- Reviewed all three saved transitions. Teaching 8.9/10. The short upright and diagonal meet in a clear fork. The open ends locate the top of the pom-pom and the short turn into the hat finishes the crease without erasing any ink. Finish 8.5/10. The scarlet strokes carry the eye around the bend. A strip of crimson makes the fold read against the white opening, and a thin line of daylight separates the two scalloped shapes.
+- Schema v5, review hashes, ledger and readiness passed. Cove served an older library and a tutorial 404. Localhost home, library, card clicks and tutorial passed at 1440×1000 and 390×844. Layout 8.9/10. The full headline fits one line with “hat” underlined. The pom-pom stays clear of the brim in both the hero and small card.
+- December 25 only. Owner edits preserved. Private sheets and prompts stay in drafts/cartoon-santa-hat/. See the December 25 automation log for deployment, IndexNow and recovery results.
+
 ## 2026-12-24 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-24
