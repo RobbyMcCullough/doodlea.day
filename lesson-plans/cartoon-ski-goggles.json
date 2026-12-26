@@ -1,0 +1,211 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-ski-goggles",
+  "finished": "assets/cartoon-ski-goggles-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One wide loop with a central rise sets both cheek curves. The blank side margins leave room for the strap ends.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative quadrants of drafts/cartoon-ski-goggles/sheet.png, read across each row. White padding of 64 pixels per side around each square cell before export. Earlier sheets in rejected-progressions had a deeper notch in the first panel. The corrected first.png was derived from the second cell of v2 by removing the lens and strap tabs."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "frame",
+      "introduced_by_step": 1,
+      "description": "Broad rounded frame with a central nose arch at the bottom."
+    },
+    {
+      "name": "lens",
+      "introduced_by_step": 2,
+      "description": "One continuous inset lens turns up above the nose."
+    },
+    {
+      "name": "left tab",
+      "introduced_by_step": 2,
+      "description": "Short rounded tab against the outside left edge."
+    },
+    {
+      "name": "right tab",
+      "introduced_by_step": 2,
+      "description": "Short rounded tab against the outside right edge."
+    },
+    {
+      "name": "left peak",
+      "introduced_by_step": 3,
+      "description": "Taller left peak rises from the inside left rim."
+    },
+    {
+      "name": "right peak",
+      "introduced_by_step": 3,
+      "description": "Lower right peak shares a valley with the left peak and ends at the right rim."
+    },
+    {
+      "name": "left cap",
+      "introduced_by_step": 3,
+      "description": "Zigzag between the slopes of the left peak."
+    },
+    {
+      "name": "right cap",
+      "introduced_by_step": 3,
+      "description": "Zigzag between the slopes of the right peak."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-ski-goggles-step-1.jpg",
+      "step_name": "Bend the frame",
+      "visible_job": "Shape the outside of the goggles around the nose.",
+      "instruction": "Across the middle of the page, draw a gently bowed top about two thirds of the page wide. Round both ends down, making the frame a little over half as tall as it is wide. Sweep in from each side along the bottom and join the curves with a low hill for the nose.",
+      "adds": [
+        "frame"
+      ],
+      "introduces": [
+        "frame"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-ski-goggles-step-2.jpg",
+      "step_name": "Follow the rim",
+      "visible_job": "Inset a single lens and attach two short strap tabs.",
+      "instruction": "Draw a second loop about a marker width inside the first. Follow the rise over the nose and keep the band even. Halfway down each outer side, draw a little box with rounded corners sticking out. Use the frame itself for the inside edge of each box.",
+      "adds": [
+        "lens",
+        "left tab",
+        "right tab"
+      ],
+      "introduces": [
+        "lens",
+        "left tab",
+        "right tab"
+      ],
+      "requires_prior_elements": [
+        "frame"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-ski-goggles-step-3.jpg",
+      "step_name": "Reflect the peaks",
+      "visible_job": "Fit two mountain peaks with snowcaps inside the lens.",
+      "instruction": "Start near the lower left corner inside the lens. Climb to a high peak, dip just above the nose, then climb to a lower peak and come down to the lower right corner. Join the slopes below each summit with a short zigzag for snow.",
+      "adds": [
+        "left peak",
+        "right peak",
+        "left cap",
+        "right cap"
+      ],
+      "introduces": [
+        "left peak",
+        "right peak",
+        "left cap",
+        "right cap"
+      ],
+      "requires_prior_elements": [
+        "frame",
+        "lens",
+        "left tab",
+        "right tab"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-ski-goggles-finished-v1.jpg",
+    "step_name": "Light up the slopes",
+    "visible_job": "Fill the frame hot pink, the tabs purple, the sky yellow and the slopes blue.",
+    "instruction": "Follow the rim with hot pink and color the strap tabs purple. Sweep yellow across the sky above the peaks. Pull blue strokes diagonally across the slopes below the zigzags, keeping both snowy tips white.",
+    "adds": [
+      "Fill the frame hot pink, the tabs purple, the sky yellow and the slopes blue."
+    ],
+    "introduces": [],
+    "allowed_changes": [
+      "Fill the frame hot pink, the tabs purple, the sky yellow and the slopes blue."
+    ],
+    "requires_prior_elements": [
+      "frame",
+      "lens",
+      "left tab",
+      "right tab",
+      "left peak",
+      "right peak",
+      "left cap",
+      "right cap"
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.8,
+    "finished_art_score": 8.6,
+    "first_step_observation": "One wide ink loop has a low arch between two broad cheeks. Both outer walls leave white space for the small tabs.",
+    "draw_through_observation": "Echoing the arch establishes the lens in one pass. The lower corners give both ends of the ridge a home, while the nose locates the dip between peaks. The snow stays paper white without a correction pen.",
+    "finished_art_observation": "Distinct streaks of electric blue run across both slopes under clean white snowcaps. A hot pink rim carries the eye around the small purple tabs without swallowing the nose opening.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "frame",
+          "lens",
+          "left tab",
+          "right tab"
+        ],
+        "observed_addition": "An inset line follows the low nose arch, with a short squared loop at each side.",
+        "instruction_match": "The band stays open around both lower bends. The outer walls double as the inside edges of the two tabs.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "frame",
+          "lens",
+          "left tab",
+          "right tab",
+          "left peak",
+          "right peak",
+          "left cap",
+          "right cap"
+        ],
+        "observed_addition": "A tall left summit and a lower right summit span the empty lens. Each has a separate jagged cap.",
+        "instruction_match": "The slopes start and end low against the lens. The valley lands just above the arch and each short zigzag has three dips.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "frame",
+          "lens",
+          "left tab",
+          "right tab",
+          "left peak",
+          "right peak",
+          "left cap",
+          "right cap"
+        ],
+        "observed_addition": "Pink fills the frame, purple fills both tabs and the yellow sky separates the two white tips above blue slopes.",
+        "instruction_match": "Diagonal blue strokes stop at both jagged boundaries. All color stays within the existing black shapes and leaves the snow white.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "asset_sha256": {
+      "assets/cartoon-ski-goggles-step-1.jpg": "f943e81699a25915b409417dbf41f1b6a32e5570bbe55ff25647a710a4a4be75",
+      "assets/cartoon-ski-goggles-step-2.jpg": "e1cdf84e42544a0b32db80924b8dda44c4eda27be511d77c3816e5c0646a958f",
+      "assets/cartoon-ski-goggles-step-3.jpg": "f95fc552852266e25f2f5ebb299263248365aaaa24f3833ead1281e218f20fd6",
+      "assets/cartoon-ski-goggles-finished-v1.jpg": "585b20cdee2865e4fc43ad26774aecfa063365d885b4f7e8a502bfe096a6d5de"
+    },
+    "contract_sha256": "87df3ba4b11c39b27e18a981a9a6b8ce6aeb692a7175e858c53d4ae7c4f94bbc"
+  }
+}

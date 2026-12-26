@@ -1,3 +1,10 @@
+## 2026-12-26 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-26
+- Day 214 · cartoon-ski-goggles · scripts/build-tutorials.mjs and lesson-plans/cartoon-ski-goggles.json. Private raster source in drafts/cartoon-ski-goggles/sheet.png. Added 64 pixels of white space around each square cell for export.
+- Two sheets had a deeper first nose arch. Kept them in rejected-progressions and derived the first outline from the second cell of v2. Teaching 8.8/10. The nose anchors the valley, and both side tabs share the frame edge. Finish 8.6/10. The white snowcaps separate the blue strokes from the yellow sky within a hot pink rim. Layout 8.8/10. The single-line heading and two peaks read clearly on desktop and mobile.
+- Reviewed all three saved transitions through color. Schema v5, hashes and readiness passed. Cove was unreachable. Checked home, library and tutorial at 1440×1000 and 390×844 on loopback, including all images and card links. Daily pair only. Primary checkout edits preserved. Deployment evidence belongs to the December 26 automation run.
+
 ## 2026-12-25 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-25

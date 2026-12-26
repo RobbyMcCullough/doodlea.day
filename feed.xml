@@ -6,7 +6,15 @@
     <atom:link href="https://doodlea.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily marker doodle lessons that build drawing confidence through small, playful art practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw ski goggles</title>
+      <link>https://doodlea.day/tutorials/cartoon-ski-goggles.html</link>
+      <guid isPermaLink="true">https://doodlea.day/tutorials/cartoon-ski-goggles.html</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw ski goggles with a mountain reflection. Nest two marker outlines, fit a pair of peaks inside the lens and save the white paper for snow.</description>
+      <media:content url="https://doodlea.day/assets/cartoon-ski-goggles-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a Santa hat</title>
       <link>https://doodlea.day/tutorials/cartoon-santa-hat.html</link>
