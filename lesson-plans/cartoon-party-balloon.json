@@ -1,0 +1,189 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-party-balloon",
+  "finished": "assets/cartoon-party-balloon-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A single round loop tapering to a low point high on the page gives the knot an obvious anchor and leaves a generous space for the string.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "First 2 × 2 felt-tip sheet in drafts/cartoon-party-balloon/sheet.png. Each 627 px square has 64 px of white padding on each side before export."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "balloon",
+      "description": "Round upper bulb tapering down to a soft point.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "knot",
+      "description": "Small flared triangle attached to the lowest point.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "string",
+      "description": "Long wavy line attached to the knot.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "upper arc",
+      "description": "Shallow arc across the upper middle meeting both sides.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "lower arc",
+      "description": "Parallel bowed line below the first, from edge to edge.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "shine",
+      "description": "One slim curved highlight inside the upper left lobe.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-party-balloon-step-1.jpg",
+      "step_name": "Float a loop",
+      "visible_job": "Make a full round top with a pinched bottom.",
+      "instruction": "Start high on the page. Sweep a round top about half the page wide, then bring the sides in to meet at a soft point just below the middle. Leave the bottom third of the page empty.",
+      "adds": [
+        "balloon"
+      ],
+      "introduces": [
+        "balloon"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-party-balloon-step-2.jpg",
+      "step_name": "Tie the balloon",
+      "visible_job": "Fit a flared knot and a wavy string to the low point.",
+      "instruction": "From the low point, draw two short lines down and apart. Connect the ends to make a tiny triangle. Start at the middle of its base and wiggle a string down the page, first right, then left and back again.",
+      "adds": [
+        "knot",
+        "string"
+      ],
+      "introduces": [
+        "knot",
+        "string"
+      ],
+      "requires_prior_elements": [
+        "balloon"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-party-balloon-step-3.jpg",
+      "step_name": "Wrap a stripe",
+      "visible_job": "Fit a pair of bowed lines across the balloon and save a sliver of shine.",
+      "instruction": "Draw a shallow smile across the widest part, touching both sides. Repeat the bend lower down to make a wide stripe. Above the stripe, draw a slim oval that tilts along the upper left edge.",
+      "adds": [
+        "upper arc",
+        "lower arc",
+        "shine"
+      ],
+      "introduces": [
+        "upper arc",
+        "lower arc",
+        "shine"
+      ],
+      "requires_prior_elements": [
+        "balloon",
+        "knot",
+        "string"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-party-balloon-finished-v1.jpg",
+    "step_name": "Fill around the shine",
+    "visible_job": "Color the balloon and knot pink and the stripe yellow.",
+    "instruction": "Follow the bend of the stripe with long yellow strokes. Color the top, bottom and knot hot pink. Work around the tilted oval so the white paper shines through.",
+    "adds": [
+      "Color the balloon and knot pink and the stripe yellow."
+    ],
+    "introduces": [],
+    "allowed_changes": [
+      "Color the balloon and knot pink and the stripe yellow."
+    ],
+    "requires_prior_elements": [
+      "balloon",
+      "knot",
+      "string",
+      "upper arc",
+      "lower arc",
+      "shine"
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.9,
+    "finished_art_score": 8.5,
+    "first_step_observation": "One bold loop fills the upper part of the square. The narrowed bottom gives the knot a distinct landing point well above the blank lower margin.",
+    "draw_through_observation": "The bottom point locates the small knot and its base starts the rightward swing of the string. The space between two smiles stays wide enough for the yellow marker. The little tilted oval saves white before the pink goes down.",
+    "finished_art_observation": "Felt-tip streaks run along the yellow arc, and the vivid pink repeats in the small knot. The black contour gives the white oval a clear edge even at card size.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "balloon",
+          "knot",
+          "string"
+        ],
+        "observed_addition": "A flared triangle touches the narrow point and a black wavy string hangs from the triangle.",
+        "instruction_match": "The string starts at the center of the short base, bends right, swings left and returns right in the empty lower third.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "balloon",
+          "knot",
+          "string",
+          "upper arc",
+          "lower arc",
+          "shine"
+        ],
+        "observed_addition": "Two downward bows connect the side walls. A tilted closed oval sits above the upper bow on the left.",
+        "instruction_match": "Both bows dip near the middle with similar spacing. The oval follows the rising outer wall without touching it. The knot and wavy line remain clear.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "balloon",
+          "knot",
+          "string",
+          "upper arc",
+          "lower arc",
+          "shine"
+        ],
+        "observed_addition": "Yellow fills the bowed stripe while hot pink fills the crown, lower taper and tiny triangle.",
+        "instruction_match": "Broad strokes bend along the two arcs. White paper is visible inside the upper left oval and the black string keeps its loose bends.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "asset_sha256": {
+      "assets/cartoon-party-balloon-step-1.jpg": "574a4bf8e64a4e3cc875f8283dedd7a79abc6797ea3873596ed70936fb92905b",
+      "assets/cartoon-party-balloon-step-2.jpg": "59df7b5e2195c7efc5ddcbeec1168db814e4b2048dbd8dacca0e618b09745e04",
+      "assets/cartoon-party-balloon-step-3.jpg": "92799e53a97bfa8254831da0c85b3fe71506105a2504555de3732ee608f2577a",
+      "assets/cartoon-party-balloon-finished-v1.jpg": "f056a4c4d53938cee5b31d96af644b58c318c774a750e4bb2232c9a8b17ab1ef"
+    },
+    "contract_sha256": "6997cf0d587567144edc01bd8dd98b8d39df92ee460bbcce8745702361db304a"
+  }
+}

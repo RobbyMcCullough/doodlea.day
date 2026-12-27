@@ -6,7 +6,15 @@
     <atom:link href="https://doodlea.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily marker doodle lessons that build drawing confidence through small, playful art practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a party balloon</title>
+      <link>https://doodlea.day/tutorials/cartoon-party-balloon.html</link>
+      <guid isPermaLink="true">https://doodlea.day/tutorials/cartoon-party-balloon.html</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a party balloon with a wavy string and a wide yellow stripe. Bend two marker lines to make the pink balloon look round.</description>
+      <media:content url="https://doodlea.day/assets/cartoon-party-balloon-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw ski goggles</title>
       <link>https://doodlea.day/tutorials/cartoon-ski-goggles.html</link>

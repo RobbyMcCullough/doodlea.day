@@ -1,3 +1,10 @@
+## 2026-12-27 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-27
+- Day 215 · cartoon-party-balloon · scripts/build-tutorials.mjs and lesson-plans/cartoon-party-balloon.json. First sheet approved. Private source in drafts/cartoon-party-balloon/sheet.png. Each square cell has 64 px of added white margin.
+- Teaching 8.9/10. Two parallel curves show how the stripe wraps around the balloon. Finish 8.5/10. Yellow strokes follow the bend and pink stops around the white oval. Layout 8.8/10. The full string fits the hero card and the underline sits under balloon at both sizes.
+- Reviewed each saved pair through the finish. Schema v5 hashes, readiness and 396 URL checks passed. Cove was unreachable. Checked home, library and tutorial on loopback at 1440×1000 and 390×844, including image loads, library card and start links. Primary edits preserved. See the December 27 automation log for production checks.
+
 ## 2026-12-26 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-26
