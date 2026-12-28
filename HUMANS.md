@@ -1,3 +1,10 @@
+## 2026-12-28 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-28
+- Day 216 · cartoon-cable-car · scripts/build-tutorials.mjs and lesson-plans/cartoon-cable-car.json. Private corrected sheet in drafts/cartoon-cable-car/sheet.png. Four square crops, all three saved transitions reviewed.
+- Teaching 8.7/10. The hanger locates the window gap below the uphill cable. Finish 8.6/10. Turquoise streaks and the narrow yellow stripe read clearly against the red. Layout 8.8/10. The underline lands beneath car and both ends of the cable stay visible. Rejected v1 for the changing floor height.
+- Schema v5 hashes, readiness and 398 local URL checks passed. Cove was unreachable. Reviewed home, library and tutorial at 1440×1000 and 390×844 on loopback, including the library card and start link. Primary edits preserved. See the December 28 automation log for deployment and recovery checks.
+
 ## 2026-12-27 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-27

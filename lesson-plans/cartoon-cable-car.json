@@ -1,0 +1,199 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-cable-car",
+  "finished": "assets/cartoon-cable-car-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One rounded box sets the level roof and floor. Leaving a generous strip of paper above it makes the suspension easy to add later.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative quadrants of drafts/cartoon-cable-car/sheet.png, read across each row. Rejected the deeper floor in the second row of rejected-progressions/v1.png. The revised cabin outline stays within the width of the marker stroke across rows."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "cabin",
+      "introduced_by_step": 1,
+      "description": "Single wide rectangle with soft corners and a level roof."
+    },
+    {
+      "name": "hanger",
+      "introduced_by_step": 2,
+      "description": "Short upright stem centered on the cabin roof."
+    },
+    {
+      "name": "cable",
+      "introduced_by_step": 2,
+      "description": "Single rising diagonal that meets the top of the hanger."
+    },
+    {
+      "name": "left window",
+      "introduced_by_step": 3,
+      "description": "Rounded pane inset from the left wall."
+    },
+    {
+      "name": "right window",
+      "introduced_by_step": 3,
+      "description": "Matching pane to the right of center."
+    },
+    {
+      "name": "upper stripe edge",
+      "introduced_by_step": 3,
+      "description": "Level stroke below the panes joining both walls."
+    },
+    {
+      "name": "lower stripe edge",
+      "introduced_by_step": 3,
+      "description": "Second level stroke above the floor joining both walls."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-cable-car-step-1.jpg",
+      "step_name": "Round the cabin",
+      "visible_job": "Set a broad box below the midpoint.",
+      "instruction": "A little above the halfway point of the page, draw a level roof. Round both ends down into short sides, then turn the corners into a flat floor. Aim for a cabin about two thirds of the page wide and a little over half as tall as it is wide.",
+      "adds": [
+        "cabin"
+      ],
+      "introduces": [
+        "cabin"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-cable-car-step-2.jpg",
+      "step_name": "Hang it on a slope",
+      "visible_job": "Join the middle of the roof to a cable that rises to the right.",
+      "instruction": "From the middle of the roof, pull a thick black stroke straight up about half a cabin height. Start the cable just to the left of the cabin and a little above the roof. Sweep up to the right through the tip of the hanger and past the far wall.",
+      "adds": [
+        "hanger",
+        "cable"
+      ],
+      "introduces": [
+        "hanger",
+        "cable"
+      ],
+      "requires_prior_elements": [
+        "cabin"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-cable-car-step-3.jpg",
+      "step_name": "Frame the view",
+      "visible_job": "Fit a pair of windows and a stripe below them.",
+      "instruction": "Fit two rounded rectangles side by side inside the cabin, just below the roof. Center the gap under the hanger. Below the windows, pull two level lines from wall to wall, leaving a marker’s width of white between them.",
+      "adds": [
+        "left window",
+        "right window",
+        "upper stripe edge",
+        "lower stripe edge"
+      ],
+      "introduces": [
+        "left window",
+        "right window",
+        "upper stripe edge",
+        "lower stripe edge"
+      ],
+      "requires_prior_elements": [
+        "cabin",
+        "hanger",
+        "cable"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-cable-car-finished-v1.jpg",
+    "step_name": "Send it uphill",
+    "visible_job": "Color the cabin red with turquoise panes and a yellow band.",
+    "instruction": "Sweep turquoise up and to the right across both windows, skipping a few slivers of paper for reflections. Run yellow along the narrow stripe. Use the same slant as the glass to fill the rest of the cabin bright red.",
+    "adds": [
+      "Color the cabin red with turquoise panes and a yellow band."
+    ],
+    "introduces": [],
+    "allowed_changes": [
+      "Color the cabin red with turquoise panes and a yellow band."
+    ],
+    "requires_prior_elements": [
+      "cabin",
+      "hanger",
+      "cable",
+      "left window",
+      "right window",
+      "upper stripe edge",
+      "lower stripe edge"
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.7,
+    "finished_art_score": 8.6,
+    "first_step_observation": "The wide rounded rectangle has short sides and level long edges. It sits low enough to leave a large uninterrupted span above the roof for the cable.",
+    "draw_through_observation": "The roof midpoint locates the hanger, then the hanger locates both the diagonal cable and the gap between the panes. The stripe starts below the panes and ends at the walls. All the areas can be colored directly.",
+    "finished_art_observation": "Two bright turquoise panes with dry white streaks stand out against the red felt tip grain. A slim yellow stripe holds its width above the floor. The black uphill stroke reads at small size.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "cabin",
+          "hanger",
+          "cable"
+        ],
+        "observed_addition": "A single solid upright meets a long ascending black line above the empty rounded cabin.",
+        "instruction_match": "The hanger rises about half a cabin height at the center and the diagonal continues beyond both walls. The floor stays level.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "cabin",
+          "hanger",
+          "cable",
+          "left window",
+          "right window",
+          "upper stripe edge",
+          "lower stripe edge"
+        ],
+        "observed_addition": "Two rounded panes fill the upper cabin and two thin parallel strokes span the space beneath them.",
+        "instruction_match": "The gap aligns under the stem. Both stripe edges meet the walls above the existing floor, and the footprint stays within the original ink width.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "cabin",
+          "hanger",
+          "cable",
+          "left window",
+          "right window",
+          "upper stripe edge",
+          "lower stripe edge"
+        ],
+        "observed_addition": "Bright turquoise, yellow and red occupy the two panes, narrow band and cabin shell respectively.",
+        "instruction_match": "The diagonal streaks leave white reflections in both panes. The black roof, hanger, cable and full stripe edges are still distinct.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "asset_sha256": {
+      "assets/cartoon-cable-car-step-1.jpg": "68d5823c0115f0d6c1d73ec45eff0b6b81a5f99814608499c798ed7c44d9e27a",
+      "assets/cartoon-cable-car-step-2.jpg": "c393fb841ca670eb7c869fbab1f3a280d0f3898e979f0dcfdd7a458245aae09a",
+      "assets/cartoon-cable-car-step-3.jpg": "593a51755772386688c6e119253ac2adc431d57f732d624b864ca1e7d56487f9",
+      "assets/cartoon-cable-car-finished-v1.jpg": "386bfcf1abba4189fefe568c1ec8d069cdbc1bd0d3beded9471c255480979ab3"
+    },
+    "contract_sha256": "68a44fcb49d730802d1429facded598c61f4e3344529a09ad24be7aa42f70afb"
+  }
+}

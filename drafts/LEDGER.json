@@ -91,6 +91,11 @@
     "cartoon-bumblebee": {
       "status": "published"
     },
+    "cartoon-cable-car": {
+      "status": "published",
+      "date": "2026-12-28",
+      "note": "Corrected cabin height after rejecting v1. Reviewed all four saved crops with fixed hanger, two window openings and a continuous stripe through marker fill."
+    },
     "cartoon-cactus-sticker": {
       "status": "published"
     },

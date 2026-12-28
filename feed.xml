@@ -6,7 +6,15 @@
     <atom:link href="https://doodlea.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily marker doodle lessons that build drawing confidence through small, playful art practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a cable car</title>
+      <link>https://doodlea.day/tutorials/cartoon-cable-car.html</link>
+      <guid isPermaLink="true">https://doodlea.day/tutorials/cartoon-cable-car.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a cable car in four steps. Hang a level cabin from a sloping cable, line up two windows and add bright marker reflections.</description>
+      <media:content url="https://doodlea.day/assets/cartoon-cable-car-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a party balloon</title>
       <link>https://doodlea.day/tutorials/cartoon-party-balloon.html</link>
