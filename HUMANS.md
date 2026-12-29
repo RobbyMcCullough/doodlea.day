@@ -1,3 +1,10 @@
+## 2026-12-29 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-29
+- Day 217 · cartoon-music-notes · scripts/build-tutorials.mjs and lesson-plans/cartoon-music-notes.json. Private sheet and built-in imagegen prompts in drafts/cartoon-music-notes/. Reviewed four saved square crops and all three transitions.
+- Teaching 8.9/10. The two stem ends locate the loops without crossing their interiors. Finish 8.6/10. Turquoise marker streaks and both white glints read at card size. Layout 8.9/10. The notes underline and four bounce marks fit both widths. Rejected the first sheet for left stem overlap and shortened both stems in the second panel.
+- Schema v5 hashes, readiness and 400 URL checks passed. Cove was unavailable. Checked home, library and tutorial at 1440×1000 and 390×844 on loopback, including library and start links. Original edits preserved. See December 29 automation memory for production and recovery results.
+
 ## 2026-12-28 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-28

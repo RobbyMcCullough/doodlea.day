@@ -1,0 +1,219 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-music-notes",
+  "finished": "assets/cartoon-music-notes-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "Two long matching slopes and two short upright ends make one band. Its bottom corners fix the starting points for the stems.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Generated four-panel raster in drafts/cartoon-music-notes/sheet.png. Each 627 px square has 54 px of white padding per side. First sheet rejected because the lower stem entered the pink oval. Shortened the stems in panel two and checked both joins again."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "beam",
+      "description": "A slanted band with upright ends above the center.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "left stem",
+      "description": "The left stem hangs from the low end.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right stem",
+      "description": "The right stem starts and ends higher.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left oval",
+      "description": "A low tilted loop at the left stem.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right oval",
+      "description": "A higher loop at the right stem.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "outer left tick",
+      "description": "A low diagonal dash above the left loop.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "inner left tick",
+      "description": "A steeper dash beside the low left dash.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "upper right tick",
+      "description": "The higher dash points up and right.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "lower right tick",
+      "description": "A flatter dash sits below the upper one.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "asset": "assets/cartoon-music-notes-step-1.jpg",
+      "step_name": "Tilt the beam",
+      "instruction": "In the upper third of the page, start a little left of center. Draw a line about half a page wide that climbs to the right. Drop a short vertical line at each end. Connect the two lower tips with a second uphill stroke.",
+      "visible_job": "Outline a single rising beam.",
+      "adds": [
+        "beam"
+      ],
+      "introduces": [
+        "beam"
+      ],
+      "requires_prior_elements": [],
+      "step": 1
+    },
+    {
+      "asset": "assets/cartoon-music-notes-step-2.jpg",
+      "step_name": "Drop two stems",
+      "instruction": "Continue the left end of the beam straight down in black, about twice the height of that short end. Drop another thick stem from the right end, just a little longer. Its tip should still sit higher than the one on the left.",
+      "visible_job": "Hang two parallel black stems.",
+      "adds": [
+        "left stem",
+        "right stem"
+      ],
+      "introduces": [
+        "left stem",
+        "right stem"
+      ],
+      "requires_prior_elements": [
+        "beam"
+      ],
+      "step": 2
+    },
+    {
+      "asset": "assets/cartoon-music-notes-step-3.jpg",
+      "step_name": "Swing out the notes",
+      "instruction": "Extend the left stem down a couple of marker widths. Swing down and left, curl around and come back up to the stem in a plump tilted oval. Extend the right stem a touch and loop left again. Flick two short marks above the left oval and two just to the right of the other one.",
+      "visible_job": "Add a pair of hollow noteheads and two pairs of bounce marks.",
+      "adds": [
+        "left oval",
+        "right oval",
+        "outer left tick",
+        "inner left tick",
+        "upper right tick",
+        "lower right tick"
+      ],
+      "introduces": [
+        "left oval",
+        "right oval",
+        "outer left tick",
+        "inner left tick",
+        "upper right tick",
+        "lower right tick"
+      ],
+      "requires_prior_elements": [
+        "beam",
+        "left stem",
+        "right stem"
+      ],
+      "step": 3
+    }
+  ],
+  "final_step": {
+    "asset": "assets/cartoon-music-notes-finished-v1.jpg",
+    "step_name": "Turn up the color",
+    "instruction": "Sweep turquoise along the slope of the beam. Fill the lower oval hot pink and the higher one golden yellow. Curve the marker around a sliver of white paper near the upper left of each oval for a shine.",
+    "visible_job": "Fill the beam and both heads with three bright colors.",
+    "adds": [
+      "Fill the beam and both heads with three bright colors."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "beam",
+      "left stem",
+      "right stem",
+      "left oval",
+      "right oval",
+      "outer left tick",
+      "inner left tick",
+      "upper right tick",
+      "lower right tick"
+    ],
+    "allowed_changes": [
+      "Fill the beam and both heads with three bright colors."
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.9,
+    "finished_art_score": 8.6,
+    "first_step_observation": "A single band rises to the right. Two near-vertical ends join the slopes. The large empty space below leaves room for two stems and loops.",
+    "draw_through_observation": "The short end works as a ruler for both stems. The lower left tip is extended farther to land on its loop. Both joins can be inked directly and the four ticks sit clear of the edges.",
+    "finished_art_observation": "The streaky turquoise band sends the eye uphill from pink to yellow. White glints follow the oval tilts and the chunky black ticks are legible even when small.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "beam",
+          "left stem",
+          "right stem"
+        ],
+        "observed_addition": "Two heavy vertical strokes descend from the ends of the white band.",
+        "instruction_match": "The low corner continues down about two end heights. The slightly longer right stroke still stops higher. Both slopes are intact.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "beam",
+          "left stem",
+          "right stem",
+          "left oval",
+          "right oval",
+          "outer left tick",
+          "inner left tick",
+          "upper right tick",
+          "lower right tick"
+        ],
+        "observed_addition": "Tilted empty loops reach left from both stem ends. Two diagonal dashes float above the low loop and two fan out to the right of the high loop.",
+        "instruction_match": "The left stem continues roughly two pen widths to its join. A smaller extension joins the right oval. Neither stem passes into the white centers, and both meet the original beam.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "beam",
+          "left stem",
+          "right stem",
+          "left oval",
+          "right oval",
+          "outer left tick",
+          "inner left tick",
+          "upper right tick",
+          "lower right tick"
+        ],
+        "observed_addition": "Turquoise follows the slant across the top. A pink low loop and yellow high loop each have a curved white shine.",
+        "instruction_match": "The saved white gaps sit on the upper left as directed. The stems, oval rims and both pairs of ticks stay black and connected to the same positions.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "contract_sha256": "eec46e2cfeedd6641ef853713c608be153609b6636762a510c526161b7f740b4",
+    "asset_sha256": {
+      "assets/cartoon-music-notes-step-1.jpg": "bb50063ee2513b0f52959d82a373d87b354c81f3989d500a71f344b2fc298f1e",
+      "assets/cartoon-music-notes-step-2.jpg": "80f4a54e0fc223790c0fd558e3d97b6f95875b38b0a637aa9a7b3a2be1c03376",
+      "assets/cartoon-music-notes-step-3.jpg": "67377fc86d51f05f593b479501d4e0982626caaf9a1ba33c52637a310d9fa069",
+      "assets/cartoon-music-notes-finished-v1.jpg": "1c281e530f7b01846cf51424752ba77aa4180008c69bf2238ce84c6dc0bf43a1"
+    }
+  }
+}
