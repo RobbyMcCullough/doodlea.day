@@ -6,7 +6,15 @@
     <atom:link href="https://doodlea.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily marker doodle lessons that build drawing confidence through small, playful art practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a cartoon crown</title>
+      <link>https://doodlea.day/tutorials/cartoon-crown.html</link>
+      <guid isPermaLink="true">https://doodlea.day/tutorials/cartoon-crown.html</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a cartoon crown with three golden points. Use the dips to line up the jewels and leave a flash of white on each gem.</description>
+      <media:content url="https://doodlea.day/assets/cartoon-crown-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw music notes</title>
       <link>https://doodlea.day/tutorials/cartoon-music-notes.html</link>

@@ -1,3 +1,10 @@
+## 2026-12-30 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-30
+- cartoon-crown · scripts/build-tutorials.mjs and lesson-plans/cartoon-crown.json. Private ImageGen source and prompts in drafts/cartoon-crown/. Reviewed four saved JPGs and every adjacent pair.
+- Day 218. Two rejected sheets shifted tip spacing. Derived panel two from the jewel panel and padded all four cells. Teaching 8.6/10. The two valleys locate the side gems. Finish 8.7/10. Three glints read against the pink and turquoise marker. Layout 8.6/10. The underlined crown fits beside the artwork and stays on one line on mobile.
+- Schema v5, readiness, 402 URL checks and loopback browser review passed. Cove was unreachable. Checked home, library, tutorial, library card and start links at 1440×1000 and 390×844. Original changes preserved. See December 30 automation memory for deployment and recovery results.
+
 ## 2026-12-29 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-29

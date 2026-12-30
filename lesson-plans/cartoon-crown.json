@@ -1,0 +1,242 @@
+{
+  "schema_version": 5,
+  "slug": "cartoon-crown",
+  "finished": "assets/cartoon-crown-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A shallow band is just two matching curves with short ends. It sets the width before the taller points.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Built-in ImageGen, drafts/cartoon-crown/sheet.png. Read across two equal rows. Two rejected sheets changed the point spacing. Panel two is an ImageGen edit of the third cell with jewels removed. Kept the other three cells from v2, aligned the band and padded all four equally."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "band",
+      "description": "Narrow curved strip centered low on the page.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "left point",
+      "description": "Left slope flares out from the band to the first tip.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "middle point",
+      "description": "Highest peak stands between two low V shapes.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right point",
+      "description": "Right slope comes back to the right band corner.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left cap",
+      "description": "Small circle touches the left tip from above.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "middle cap",
+      "description": "Small circle on the highest point.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right cap",
+      "description": "Small circle touches the right tip.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "diamond",
+      "description": "Upright diamond above the center of the band.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "left jewel",
+      "description": "Round gem to the left of the diamond.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right jewel",
+      "description": "Round gem to the right of the diamond.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/cartoon-crown-step-1.jpg",
+      "step_name": "Bend the band",
+      "visible_job": "Outline a shallow curved strip low on the page.",
+      "instruction": "Across the lower third of your page, pull a gentle smile about two thirds of the page wide. Draw a matching curve a little below it. Round the corners as you join the ends with two short strokes.",
+      "adds": [
+        "band"
+      ],
+      "introduces": [
+        "band"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/cartoon-crown-step-2.jpg",
+      "step_name": "Raise three points",
+      "visible_job": "Build a three-point zigzag capped by three small circles.",
+      "instruction": "From the top left corner, lean up and out to the first point. Dip down and right, then climb to a taller point over the middle of the band. Dip again, rise to match the first point and return to the top right corner. Rest a small circle on each tip.",
+      "adds": [
+        "left point",
+        "middle point",
+        "right point",
+        "left cap",
+        "middle cap",
+        "right cap"
+      ],
+      "introduces": [
+        "left point",
+        "middle point",
+        "right point",
+        "left cap",
+        "middle cap",
+        "right cap"
+      ],
+      "requires_prior_elements": [
+        "band"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/cartoon-crown-step-3.jpg",
+      "step_name": "Set the jewels",
+      "visible_job": "Fit a tall diamond and two round gems above the band.",
+      "instruction": "Start just below the tallest point, level with the two dips. Draw a tall diamond with its bottom tip just above the band. Below each dip, draw a smaller circle halfway between the diamond and the outer edge.",
+      "adds": [
+        "diamond",
+        "left jewel",
+        "right jewel"
+      ],
+      "introduces": [
+        "diamond",
+        "left jewel",
+        "right jewel"
+      ],
+      "requires_prior_elements": [
+        "band",
+        "left point",
+        "middle point",
+        "right point",
+        "left cap",
+        "middle cap",
+        "right cap"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/cartoon-crown-finished-v1.jpg",
+    "step_name": "Give the gold a glow",
+    "visible_job": "Fill the gold, orange band and three bright jewels.",
+    "instruction": "Sweep yellow up into the points and fill the three tip circles. Fill the band orange from end to end. Color the diamond hot pink and the round jewels turquoise. Leave a white streak at the upper left of each gem to catch the light.",
+    "adds": [
+      "Fill the gold, orange band and three bright jewels."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "band",
+      "left point",
+      "middle point",
+      "right point",
+      "left cap",
+      "middle cap",
+      "right cap",
+      "diamond",
+      "left jewel",
+      "right jewel"
+    ],
+    "allowed_changes": [
+      "Fill the gold, orange band and three bright jewels."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.6,
+    "finished_art_score": 8.7,
+    "first_step_observation": "Two shallow black curves bow together and short round ends close the band. The blank area above is ample for the taller middle point.",
+    "draw_through_observation": "Following the two dips sets up the flanking gems without a measuring line. Putting the three caps in the second frame keeps the zigzag fixed through the jewel step.",
+    "finished_art_observation": "The vivid pink diamond is easy to find between the two cool circles. Broken yellow marker strokes and white glints stand out against the heavy outline.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "band",
+          "left point",
+          "middle point",
+          "right point",
+          "left cap",
+          "middle cap",
+          "right cap"
+        ],
+        "observed_addition": "Two sides flare from the top of the band to lower outer caps. Two dips flank the taller center peak with its third cap.",
+        "instruction_match": "The band stays low and bowed. Each pair of sloping strokes meets the outside of a circle without crossing its center.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "band",
+          "left point",
+          "middle point",
+          "right point",
+          "left cap",
+          "middle cap",
+          "right cap",
+          "diamond",
+          "left jewel",
+          "right jewel"
+        ],
+        "observed_addition": "A tall diamond occupies the middle gap. Two round gems sit lower, one beneath each dip. The three caps remain clear above.",
+        "instruction_match": "The top of the diamond is near dip height and the bottom stops before the band. Both outer slopes and the two valleys stay put.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "band",
+          "left point",
+          "middle point",
+          "right point",
+          "left cap",
+          "middle cap",
+          "right cap",
+          "diamond",
+          "left jewel",
+          "right jewel"
+        ],
+        "observed_addition": "Yellow fills the three capped peaks above an orange band. The central diamond is pink and both lower circles are turquoise.",
+        "instruction_match": "All three white glints sit at the upper left as instructed. The black edges still separate each jewel from the yellow and the band.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "contract_sha256": "8e50f2352d6853a9ede5c8d34b1228c8d081beff4301141e5c79b72f12b9f67a",
+    "asset_sha256": {
+      "assets/cartoon-crown-step-1.jpg": "52a2a9de96349704cedd7e5c61c0891e3ffc94d482bbd5729bb592e3ac9c72c7",
+      "assets/cartoon-crown-step-2.jpg": "ae6a9190dd63bac7da84ba9613c5868ade1ee8202cad0b9b450c42c37887911a",
+      "assets/cartoon-crown-step-3.jpg": "b436a2a8d9908d59dad27be3517d90645153c036aabb4a38d37453d82a20f34a",
+      "assets/cartoon-crown-finished-v1.jpg": "de6ec83229e03c21a1f3134b4194177522206954d788bf0241ac4d9f9f947753"
+    }
+  },
+  "rejection_checks": [
+    "No displacement or loss of earlier strokes",
+    "Check every repeated landmark and reject any new structure in the color panel"
+  ]
+}
