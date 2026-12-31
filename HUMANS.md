@@ -1,3 +1,10 @@
+## 2026-12-31 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-31
+- disco-ball · scripts/build-tutorials.mjs and lesson-plans/disco-ball.json. First ImageGen sheet and prompt kept privately in drafts/disco-ball/. Reviewed four padded JPGs and all three transitions.
+- Day 219. Teaching 8.8/10. Connecting the arcs beside the cord leaves four columns and the white tiles match the row instructions. Finish 8.7/10. Felt-tip streaks show through twelve colored mirrors between yellow flashes. Layout 8.9/10 at both widths. The single-line headline underlines ball and the outer glints clear the card edges.
+- Schema v5 and readiness passed with 404 local URL checks. Cove unavailable. Reviewed home, library, tutorial and links via loopback at 1440×1000 and 390×844. Preserved the primary checkout. See December 31 automation memory for deployment and draft recovery.
+
 ## 2026-12-30 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-30

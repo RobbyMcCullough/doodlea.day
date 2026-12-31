@@ -1,0 +1,239 @@
+{
+  "schema_version": 5,
+  "slug": "disco-ball",
+  "finished": "assets/disco-ball-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One loop and a short vertical stroke give the learner a circle and a top point from which to divide it.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "ImageGen contact sheet saved in drafts/disco-ball/sheet.png. Direct contours with no temporary guides. First sheet, four 627 px square cells with 56 px white margins added to each side."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "ball",
+      "description": "Round unbroken outer contour in the center.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "cord",
+      "description": "Straight stroke attached at twelve o’clock.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "center seam",
+      "description": "Vertical diameter aligned with cord.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left bow",
+      "description": "Arc from top to bottom bending left.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right bow",
+      "description": "Arc from top to bottom bending right.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "equator",
+      "description": "Level line across the middle.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "top seam",
+      "description": "Upper curve crosses the columns above center.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "bottom seam",
+      "description": "Lower curve crosses the columns below center.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "left flash",
+      "description": "Four-point sparkle clear of the upper left edge.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right flash",
+      "description": "Four-point sparkle clear of the lower right edge.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/disco-ball-step-1.jpg",
+      "step_name": "Hang a circle",
+      "visible_job": "Draw a large round ball with one hanging line.",
+      "instruction": "Draw a circle a little over half the width of the page. Leave room above it. Pull a short black line straight up from the very top for the cord.",
+      "adds": [
+        "ball",
+        "cord"
+      ],
+      "introduces": [
+        "ball",
+        "cord"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/disco-ball-step-2.jpg",
+      "step_name": "Bow the columns",
+      "visible_job": "Divide the ball into four columns from pole to pole.",
+      "instruction": "Draw a straight line from the foot of the cord to the bottom of the circle. Start just left of the cord, bow out to the left and land just left of the bottom of that line. Mirror the curve on the right.",
+      "adds": [
+        "center seam",
+        "left bow",
+        "right bow"
+      ],
+      "introduces": [
+        "center seam",
+        "left bow",
+        "right bow"
+      ],
+      "requires_prior_elements": [
+        "ball",
+        "cord"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/disco-ball-step-3.jpg",
+      "step_name": "Cut the mirror tiles",
+      "visible_job": "Cross the columns with three seams and flank the ball with two glints.",
+      "instruction": "Draw a level line across the middle. Halfway up, draw an arc from edge to edge that bows up. Mirror it below, bowing down. Outside the circle, draw a four-point sparkle at the upper left and another at the lower right.",
+      "adds": [
+        "equator",
+        "top seam",
+        "bottom seam",
+        "left flash",
+        "right flash"
+      ],
+      "introduces": [
+        "equator",
+        "top seam",
+        "bottom seam",
+        "left flash",
+        "right flash"
+      ],
+      "requires_prior_elements": [
+        "ball",
+        "cord",
+        "center seam",
+        "left bow",
+        "right bow"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/disco-ball-finished-v1.jpg",
+    "step_name": "Switch on the lights",
+    "visible_job": "Fill existing mirror tiles and sparkles with bright marker.",
+    "instruction": "Leave one tile white in each row. From the top down, skip the first, third, second and fourth tiles. Fill the rest with pink, turquoise and violet, using each color once per row. Give both sparkles a shot of yellow.",
+    "adds": [
+      "Fill existing mirror tiles and sparkles with bright marker."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "ball",
+      "cord",
+      "center seam",
+      "left bow",
+      "right bow",
+      "equator",
+      "top seam",
+      "bottom seam",
+      "left flash",
+      "right flash"
+    ],
+    "allowed_changes": [
+      "Fill existing mirror tiles and sparkles with bright marker."
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.8,
+    "finished_art_score": 8.7,
+    "first_step_observation": "A broad black loop leaves white corners for both flashes. Its short upright cord provides a clear starting point for the diameter.",
+    "draw_through_observation": "Placing the arcs just beside the cord leaves four distinct columns. Bowing the two crossbars in opposite directions turns them into sixteen tiles with enough room to aim the marker into the corners.",
+    "finished_art_observation": "The alternating white tiles read as reflected light even at small size. Diagonal felt-tip streaks stay visible in the pink and turquoise against the solid black seams.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "ball",
+          "cord",
+          "center seam",
+          "left bow",
+          "right bow"
+        ],
+        "observed_addition": "One straight seam continues down from the cord. The two bowed seams reach the rim on either side at top and bottom.",
+        "instruction_match": "Both outside strips are narrower at mid-height than the middle pair. All four spaces remain clear.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "ball",
+          "cord",
+          "center seam",
+          "left bow",
+          "right bow",
+          "equator",
+          "top seam",
+          "bottom seam",
+          "left flash",
+          "right flash"
+        ],
+        "observed_addition": "A level equator and two outward arcs cross all four columns. Four-point glints sit clear of the upper left and lower right edges.",
+        "instruction_match": "The three vertical strokes retain their joins and the rows narrow at the sides. The lower rim has slight hand-drawn variation within a stroke width. Both stars have scooped sides.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "ball",
+          "cord",
+          "center seam",
+          "left bow",
+          "right bow",
+          "equator",
+          "top seam",
+          "bottom seam",
+          "left flash",
+          "right flash"
+        ],
+        "observed_addition": "Twelve mirrors take pink, turquoise and violet. Both stars turn yellow, clear of the black outer ring.",
+        "instruction_match": "White tiles fall in columns one, three, two and four from the top down. The cord, three vertical seams and three crossbars stay black.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "contract_sha256": "6d3f626ed353d119cee7dc02f5e7b29e4bb4b30ea2406a1d1ec1a2efc60eb7a7",
+    "asset_sha256": {
+      "assets/disco-ball-step-1.jpg": "684a8b7b947d10e0d4cb7787b1952899f60851e765a921ae1363e106b4cd1e73",
+      "assets/disco-ball-step-2.jpg": "8d6e543f92f88afb3ca144f77d02e22389217b939a7efba6d773372f451505d6",
+      "assets/disco-ball-step-3.jpg": "7dd805c02aff89d6be80d4287e7be9190e53aecb5fef45c92cd0e40a15693ce0",
+      "assets/disco-ball-finished-v1.jpg": "39af8d002204abad170826e7ad529c24d8ba73a6d7f2d2acfc2b2828779d60ae"
+    }
+  },
+  "rejection_checks": [
+    "Reject an extra row or column, a shifted cord or a broken circle.",
+    "Keep both four-point glints outside the sphere before color."
+  ]
+}
