@@ -816,6 +816,11 @@
       "date": "2026-09-16",
       "note": "Rejected before image generation after deeper archive review: bowl-of-macaroni already teaches the same bowl, rim, food-mound, and layered-overlap problem. No draft folder or art was created."
     },
+    "heart-calendar": {
+      "status": "published",
+      "date": "2027-01-01",
+      "note": "January 1 lesson. Four square raster masters reviewed against instructions. See schema v5 plan for observations and hashes."
+    },
     "heart-with-a-bandage": {
       "status": "published",
       "date": "2026-08-10",

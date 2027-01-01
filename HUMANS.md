@@ -1,3 +1,9 @@
+## 2027-01-01 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2027-01-01
+- Day 220 · heart-calendar · See scripts/build-tutorials.mjs and lesson-plans/ for the four-step lesson. Private sheets and prompts remain in drafts/. Reviewed the four saved JPGs and all three adjacent transitions. Teaching 8.9/10. The divider locates the notch and both loops land on the existing top edge. Finish 8.5/10. Horizontal turquoise strokes and diagonal pink strokes read clearly in the heavy outline. Layout 8.9/10. Calendar stays on one line above the full illustration on mobile. Three private ImageGen iterations had unequal page heights. Sheet v4 matches them using a 36 px overlap in the straight sides of the upper row.
+- Schema v5, readiness (406 URLs) and home, library and tutorial QA at 1440×1000 and 390×844 passed on loopback. Cove unreachable. Primary edits preserved. See the January 1 automation log for production verification and recovery status.
+
 ## 2026-12-31 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / doodlea.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.doodlea-day-2026-12-31

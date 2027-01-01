@@ -1,0 +1,186 @@
+{
+  "schema_version": 5,
+  "slug": "heart-calendar",
+  "finished": "assets/heart-calendar-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A single rounded rectangle with room above the top is enough to place both binding loops later. No corners need to be erased.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Built-in ImageGen in drafts/heart-calendar/. Early pages too short in v1 and v3, too tall in v2. Sheet v4 uses a 36 px crop overlap in the straight sides of the v3 top row to match the bottom row. Native square cells, no stretching."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "page",
+      "introduced_by_step": 1,
+      "description": "One closed rounded rectangle facing straight ahead."
+    },
+    {
+      "name": "divider",
+      "introduced_by_step": 2,
+      "description": "Horizontal stroke joining the page edges near the top."
+    },
+    {
+      "name": "left loop",
+      "introduced_by_step": 2,
+      "description": "Left arch rests on the top edge."
+    },
+    {
+      "name": "right loop",
+      "introduced_by_step": 2,
+      "description": "Right arch rests on the top edge."
+    },
+    {
+      "name": "heart",
+      "introduced_by_step": 3,
+      "description": "Two rounded lobes share a low point beneath the divider."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/heart-calendar-step-1.jpg",
+      "step_name": "Round the page",
+      "visible_job": "Close the four rounded corners of a wide page.",
+      "instruction": "A little below the center of your paper, draw a rectangle about three quarters as tall as it is wide. Make it big enough to span most of the paper. Round the corners as you turn and leave room above for the loops.",
+      "adds": [
+        "page"
+      ],
+      "introduces": [
+        "page"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/heart-calendar-step-2.jpg",
+      "step_name": "Bind the top",
+      "visible_job": "Add the top band and two standing loops.",
+      "instruction": "Draw a line from edge to edge a quarter of the way down the page. At a quarter and three quarters of the way across the top, draw two small upside-down U shapes. Land both ends of each U on the top edge.",
+      "adds": [
+        "divider",
+        "left loop",
+        "right loop"
+      ],
+      "introduces": [
+        "divider",
+        "left loop",
+        "right loop"
+      ],
+      "requires_prior_elements": [
+        "page"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/heart-calendar-step-3.jpg",
+      "step_name": "Mark a special day",
+      "visible_job": "Center a large heart in the white space underneath.",
+      "instruction": "Find the middle of the divider and move straight down about a third of the way to the bottom edge. Start the heart here. Curve up and left, around and down to a point just above the bottom edge. Return to the notch and round the right side to the same point.",
+      "adds": [
+        "heart"
+      ],
+      "introduces": [
+        "heart"
+      ],
+      "requires_prior_elements": [
+        "page",
+        "divider",
+        "left loop",
+        "right loop"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/heart-calendar-finished-v1.jpg",
+    "step_name": "Fill the heart",
+    "visible_job": "Color the band turquoise, both loops yellow and the heart bright pink.",
+    "instruction": "Sweep turquoise across the top band from left to right. Fill both loops yellow. Trace just inside the heart with hot pink, then fill it with short diagonal strokes running from lower left to upper right. Keep the rest of the page white.",
+    "adds": [
+      "Color the band turquoise, both loops yellow and the heart bright pink."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "page",
+      "divider",
+      "left loop",
+      "right loop",
+      "heart"
+    ],
+    "allowed_changes": [
+      "Color the band turquoise, both loops yellow and the heart bright pink."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.9,
+    "finished_art_score": 8.5,
+    "first_step_observation": "A broad unbroken rectangle sits low on the paper, with four clear rounded corners and a deep blank strip above for the arches.",
+    "draw_through_observation": "The divider and both loop feet land on existing edges. Measuring down from the divider locates the notch, with white space left between each lobe and the band. The lower edge holds its height throughout the repaired sequence.",
+    "finished_art_observation": "Thick irregular black ink holds a vivid pink heart clear of the turquoise band. Distinct diagonal pink strokes and horizontal turquoise streaks show the marker direction. Small yellow loops stay readable.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "page",
+          "divider",
+          "left loop",
+          "right loop"
+        ],
+        "observed_addition": "One horizontal band and two equal arches turn the empty rectangle into a calendar.",
+        "instruction_match": "The arch feet stop on the top stroke at either side of the quarter marks. The divider joins both sides one quarter down.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "page",
+          "divider",
+          "left loop",
+          "right loop",
+          "heart"
+        ],
+        "observed_addition": "A single outlined heart fills about half the page width below the divider.",
+        "instruction_match": "The notch sits one third down the open area, aligned over the point. Neither lobe touches the divider and the base stays below the point.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "page",
+          "divider",
+          "left loop",
+          "right loop",
+          "heart"
+        ],
+        "observed_addition": "Two yellow arches sit above a turquoise strip and a hot pink heart. White paper shows all around the heart.",
+        "instruction_match": "Horizontal strokes cross the band and the pink streaks slope up to the right. All color stops at the prior black outlines.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "contract_sha256": "53fca379e9aa18b67d9c4bef25b1356b5e037f00a3141c0bf9dfd84a180be5ef",
+    "asset_sha256": {
+      "assets/heart-calendar-step-1.jpg": "4db31b65308f79773f9cde432359fe6ec714eef761e1a690f4360a89152745be",
+      "assets/heart-calendar-step-2.jpg": "8bd5181aeb3b92df2d205c946d49186db9e4b685b3a2c11a72c3f21623c4c5bc",
+      "assets/heart-calendar-step-3.jpg": "eda0b303947413023ff074e63ba9d2f2a890c0cf27321b96bf1f137de141d6d8",
+      "assets/heart-calendar-finished-v1.jpg": "44dbfee9fd12a691e30b309304145f672e036d864fbb65033945f43deab74a21"
+    }
+  },
+  "rejection_checks": [
+    "Keep both loop bases on the unbroken top line.",
+    "Reject extra dates, page edges or accents appearing during color."
+  ]
+}
